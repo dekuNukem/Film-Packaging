@@ -16,8 +16,8 @@ Want to contribute? [Check out the guidelines!](../contribution_guide.md)
 
 ```
 Last Updated: Dec 08 2026
-Unique items: 825
-Total scans : 1485
+Unique items: 833
+Total scans : 1506
 ```
 
 -----
@@ -76,6 +76,7 @@ Total scans : 1485
 - [Agfa Isopan ISS Rapid (ref: 3aee)](#agfa-isopan-iss-rapid-ref-3aee)
 - [Agfa Isopan Portrait (ref: b974)](#agfa-isopan-portrait-ref-b974)
 - [Agfa Isopan Portrait (ref: 19b5)](#agfa-isopan-portrait-ref-19b5)
+- [Agfa Isopan Super Special Film (ref: aac6)](#agfa-isopan-super-special-film-ref-aac6)
 - [Agfa Optima II 400 (ref: fdf0)](#agfa-optima-ii-400-ref-fdf0)
 - [Agfa Plaques Chromo Isolar (ref: 2c8a)](#agfa-plaques-chromo-isolar-ref-2c8a)
 - [Agfa Trockenplatten (ref: 0937)](#agfa-trockenplatten-ref-0937)
@@ -190,8 +191,10 @@ Total scans : 1485
 - [Fujifilm Fujichrome Sensia 200 (ref: 3a01)](#fujifilm-fujichrome-sensia-200-ref-3a01)
 - [Fujifilm Fujichrome Velvia (ref: 3182)](#fujifilm-fujichrome-velvia-ref-3182)
 - [Fujifilm Fujichrome Velvia (ref: 1ba8)](#fujifilm-fujichrome-velvia-ref-1ba8)
+- [Fujifilm Fujichrome Velvia 100 (ref: ad14)](#fujifilm-fujichrome-velvia-100-ref-ad14)
 - [Fujifilm Fujichrome Velvia 100F (ref: f7fb)](#fujifilm-fujichrome-velvia-100f-ref-f7fb)
 - [Fujifilm Fujichrome Velvia 100F (ref: 32d4)](#fujifilm-fujichrome-velvia-100f-ref-32d4)
+- [Fujifilm Fujichrome Velvia 50 (ref: a73a)](#fujifilm-fujichrome-velvia-50-ref-a73a)
 - [Fujifilm Fujicolor 100 (ref: 013b)](#fujifilm-fujicolor-100-ref-013b)
 - [Fujifilm Fujicolor 100 (ref: b3c9)](#fujifilm-fujicolor-100-ref-b3c9)
 - [Fujifilm Fujicolor 100 (ref: ac71)](#fujifilm-fujicolor-100-ref-ac71)
@@ -203,6 +206,7 @@ Total scans : 1485
 - [Fujifilm Fujicolor HR100 (ref: 2335)](#fujifilm-fujicolor-hr100-ref-2335)
 - [Fujifilm Fujicolor NPL 160 (ref: d10b)](#fujifilm-fujicolor-npl-160-ref-d10b)
 - [Fujifilm Fujicolor NPS 160 (ref: 5e85)](#fujifilm-fujicolor-nps-160-ref-5e85)
+- [Fujifilm Fujicolor Natura 1600 (ref: 9082)](#fujifilm-fujicolor-natura-1600-ref-9082)
 - [Fujifilm Fujicolor Natura 1600 (ref: 2e06)](#fujifilm-fujicolor-natura-1600-ref-2e06)
 - [Fujifilm Fujicolor Natura 1600 (ref: 52aa)](#fujifilm-fujicolor-natura-1600-ref-52aa)
 - [Fujifilm Fujicolor Natura 1600 (ref: c8ed)](#fujifilm-fujicolor-natura-1600-ref-c8ed)
@@ -419,6 +423,7 @@ Total scans : 1485
 - [Kodak Ektacolor Pro 400 (ref: 36c6)](#kodak-ektacolor-pro-400-ref-36c6)
 - [Kodak Ektacolor Pro 800 (ref: 4239)](#kodak-ektacolor-pro-800-ref-4239)
 - [Kodak Ektacolor Pro Gold (ref: c3f8)](#kodak-ektacolor-pro-gold-ref-c3f8)
+- [Kodak Ektacolor Pro Gold 1000 (ref: 1856)](#kodak-ektacolor-pro-gold-1000-ref-1856)
 - [Kodak Ektagraphic HC Slide Film (ref: d2a2)](#kodak-ektagraphic-hc-slide-film-ref-d2a2)
 - [Kodak Ektapan 100 (ref: aae1)](#kodak-ektapan-100-ref-aae1)
 - [Kodak Ektapan 400 (ref: 9ea4)](#kodak-ektapan-400-ref-9ea4)
@@ -489,6 +494,7 @@ Total scans : 1485
 - [Kodak Kodacolor Gold 400 (ref: 473d)](#kodak-kodacolor-gold-400-ref-473d)
 - [Kodak Kodacolor II (ref: c326)](#kodak-kodacolor-ii-ref-c326)
 - [Kodak Kodacolor II (ref: 4108)](#kodak-kodacolor-ii-ref-4108)
+- [Kodak Kodacolor II (ref: 5c45)](#kodak-kodacolor-ii-ref-5c45)
 - [Kodak Kodacolor II (ref: b19e)](#kodak-kodacolor-ii-ref-b19e)
 - [Kodak Kodacolor II (ref: f435)](#kodak-kodacolor-ii-ref-f435)
 - [Kodak Kodacolor II (ref: 7310)](#kodak-kodacolor-ii-ref-7310)
@@ -760,6 +766,8 @@ Total scans : 1485
 - [Polaroid Originals Color Spectra Film (ref: 7d0a)](#polaroid-originals-color-spectra-film-ref-7d0a)
 - [Polaroid Originals Color i-Type Film (ref: 79a3)](#polaroid-originals-color-i-type-film-ref-79a3)
 - [Porst Color N21 (ref: 494a)](#porst-color-n21-ref-494a)
+- [Porst Color Super CN (ref: b1ed)](#porst-color-super-cn-ref-b1ed)
+- [Porst Colorfilm N 21 (ref: e8a1)](#porst-colorfilm-n-21-ref-e8a1)
 - [Premium Super XG (ref: 8ccd)](#premium-super-xg-ref-8ccd)
 - [PrinzColor Colour Negative Film (ref: 448c)](#prinzcolor-colour-negative-film-ref-448c)
 - [Reflx Lab 200T (ref: d847)](#reflx-lab-200t-ref-d847)
@@ -1983,6 +1991,20 @@ UUID  : 08e940883895476d8de94bc5137419b5
 
 <a href="./archive/00456_000.jpg" target="_blank">
 	<img src="./lowres/00456_000.jpg" alt="Agfa Isopan Portrait 12x16.5cm film box outside" loading="lazy" width="500" height="365">
+</a>
+
+#### Agfa Isopan Super Special Film (ref: aac6)
+
+```
+Format: 120          |  Process : BW      
+ISO   : 100          |  Expiry  : 1958-07 
+Type  : Refill       |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Luci 101
+UUID  : ef594441d5a042b69bea024e784faac6
+```
+
+<a href="./archive/00837_000.jpg" target="_blank">
+	<img src="./lowres/00837_000.jpg" alt="Agfa Isopan Super Special Film 120 film box outside" loading="lazy" width="500" height="376">
 </a>
 
 #### Agfa Optima II 400 (ref: fdf0)
@@ -4266,6 +4288,20 @@ UUID  : 8513abf4476f41c880303c3116ee1ba8
 	<img src="./lowres/00510_000.jpg" alt="Fujifilm Fujichrome Velvia 35mm film box outside" loading="lazy" width="420" height="499">
 </a>
 
+#### Fujifilm Fujichrome Velvia 100 (ref: ad14)
+
+```
+Format: 35mm         |  Process : E-6     
+ISO   : 100          |  Expiry  : 2028-06 
+Type  : Single Pack  |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Dialupdude
+UUID  : fbd463c4570c4b91a5a090aea13ead14
+```
+
+<a href="./archive/00834_000.jpg" target="_blank">
+	<img src="./lowres/00834_000.jpg" alt="Fujifilm Fujichrome Velvia 100 35mm film box outside" loading="lazy" width="425" height="500">
+</a>
+
 #### Fujifilm Fujichrome Velvia 100F (ref: f7fb)
 
 ```
@@ -4292,6 +4328,20 @@ UUID  : ce5c1d786286427ba5633091b06432d4
 
 <a href="./archive/00056_000.jpg" target="_blank">
 	<img src="./lowres/00056_000.jpg" alt="Fujifilm Fujichrome Velvia 100F 35mm film box outside" loading="lazy" width="425" height="499">
+</a>
+
+#### Fujifilm Fujichrome Velvia 50 (ref: a73a)
+
+```
+Format: 35mm         |  Process : E-6     
+ISO   : 50           |  Expiry  : 2028-02 
+Type  : Single Pack  |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Dialupdude
+UUID  : 1974745503d74dcc9b73e13fb4a3a73a
+```
+
+<a href="./archive/00835_000.jpg" target="_blank">
+	<img src="./lowres/00835_000.jpg" alt="Fujifilm Fujichrome Velvia 50 35mm film box outside" loading="lazy" width="437" height="500">
 </a>
 
 #### Fujifilm Fujicolor 100 (ref: 013b)
@@ -4495,6 +4545,20 @@ UUID  : 576142521c2f4fe5abc387032bcc5e85
 
 <a href="./archive/00053_001.jpg" target="_blank">
 	<img src="./lowres/00053_001.jpg" alt="Fujifilm Fujicolor NPS 160 35mm film box inside" loading="lazy" width="449" height="500">
+</a>
+
+#### Fujifilm Fujicolor Natura 1600 (ref: 9082)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 400          |  Expiry  : 2012-12 
+Type  : Multi-Pack-5 |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 8c4d3a99284b4a41a36b3aaaf00f9082
+```
+
+<a href="./archive/00831_000.jpg" target="_blank">
+	<img src="./lowres/00831_000.jpg" alt="Fujifilm Fujicolor Natura 1600 120 film box outside" loading="lazy" width="500" height="236">
 </a>
 
 #### Fujifilm Fujicolor Natura 1600 (ref: 2e06)
@@ -8616,6 +8680,35 @@ UUID  : 7456456d09c844c8ab046abd9c17c3f8
 	<img src="./lowres/00027_003.jpg" alt="Kodak Ektacolor Pro Gold 220 film box leaflet" loading="lazy" width="203" height="499">
 </a>
 
+#### Kodak Ektacolor Pro Gold 1000 (ref: 1856)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 1000         |  Expiry  : 1999-10 
+Type  : Single Pack  |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 761b55efbdcd489f9249f8f4bb2f1856
+Notes : GPZ
+```
+
+<a href="./archive/00830_000.jpg" target="_blank">
+	<img src="./lowres/00830_000.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film box outside" loading="lazy" width="500" height="481">
+</a>
+
+
+`UUID: 19d3cd93a2ac4b77ba3984f7dce937cf`↓
+
+<a href="./archive/00830_001.jpg" target="_blank">
+	<img src="./lowres/00830_001.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film box inside" loading="lazy" width="500" height="481">
+</a>
+
+
+`UUID: 12e1c0b1780f4a229a60f563364703af`↓
+
+<a href="./archive/00830_002.jpg" target="_blank">
+	<img src="./lowres/00830_002.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film cartridge" loading="lazy" width="375" height="500">
+</a>
+
 #### Kodak Ektagraphic HC Slide Film (ref: d2a2)
 
 ```
@@ -10009,6 +10102,34 @@ UUID  : 3bfb81116e54468fb296098a03ad4108
 
 <a href="./archive/00325_002.jpg" target="_blank">
 	<img src="./lowres/00325_002.jpg" alt="Kodak Kodacolor II 120 film box leaflet" loading="lazy" width="218" height="499">
+</a>
+
+#### Kodak Kodacolor II (ref: 5c45)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 100          |  Expiry  : 1979-07 
+Type  : Single Pack  |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Luci 101
+UUID  : 6296c0e85f3148779ef392d73bdd5c45
+```
+
+<a href="./archive/00836_000.jpg" target="_blank">
+	<img src="./lowres/00836_000.jpg" alt="Kodak Kodacolor II 120 film box outside" loading="lazy" width="496" height="499">
+</a>
+
+
+`UUID: 8368a17e42be40dfb91e2cbf11feacd0`↓
+
+<a href="./archive/00836_001.jpg" target="_blank">
+	<img src="./lowres/00836_001.jpg" alt="Kodak Kodacolor II 120 film box leaflet" loading="lazy" width="218" height="500">
+</a>
+
+
+`UUID: c489b52eebf44b388a0da244217410cc`↓
+
+<a href="./archive/00836_002.jpg" target="_blank">
+	<img src="./lowres/00836_002.jpg" alt="Kodak Kodacolor II 120 film box leaflet" loading="lazy" width="218" height="500">
 </a>
 
 #### Kodak Kodacolor II (ref: b19e)
@@ -15496,6 +15617,97 @@ UUID  : e08418889f714c9dbda0858718e0494a
 	<img src="./lowres/00046_001.jpg" alt="Porst Color N21 35mm film box leaflet" loading="lazy" width="500" height="426">
 </a>
 
+#### Porst Color Super CN (ref: b1ed)
+
+```
+Format: 35mm         |  Process : C-41    
+ISO   : 200          |  Expiry  : 1993-09 
+Type  : Refill       |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 766bd9289c704b15b30c8d09d5cdb1ed
+```
+
+<a href="./archive/00832_000.jpg" target="_blank">
+	<img src="./lowres/00832_000.jpg" alt="Porst Color Super CN 35mm film box outside" loading="lazy" width="412" height="499">
+</a>
+
+
+`UUID: c080ee79c0e540018b7a46e1c6714883`↓
+
+<a href="./archive/00832_001.jpg" target="_blank">
+	<img src="./lowres/00832_001.jpg" alt="Porst Color Super CN 35mm film cartridge" loading="lazy" width="500" height="500">
+</a>
+
+#### Porst Colorfilm N 21 (ref: e8a1)
+
+```
+Format: 126          |  Process : C-41    
+ISO   : 100          |  Expiry  : 1986-06 
+Type  : Single Pack  |  Quantity: 24 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : ea1573c5927445bab1d43a00e7f7e8a1
+```
+
+<a href="./archive/00833_000.jpg" target="_blank">
+	<img src="./lowres/00833_000.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="375" height="500">
+</a>
+
+
+`UUID: 6239548075074a94a9ca811ebe9e240b`↓
+
+<a href="./archive/00833_001.jpg" target="_blank">
+	<img src="./lowres/00833_001.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="375" height="500">
+</a>
+
+
+`UUID: 1f49692570c24f18837ae53477390a2a`↓
+
+<a href="./archive/00833_002.jpg" target="_blank">
+	<img src="./lowres/00833_002.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: 9f4ab003f1db4e769b645a5af2fb86a2`↓
+
+<a href="./archive/00833_003.jpg" target="_blank">
+	<img src="./lowres/00833_003.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: c2808c2a516841e2907449c526dd0e4f`↓
+
+<a href="./archive/00833_004.jpg" target="_blank">
+	<img src="./lowres/00833_004.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="375">
+</a>
+
+
+`UUID: e0adeebcddaa4d92b6578bc8727cd612`↓
+
+<a href="./archive/00833_005.jpg" target="_blank">
+	<img src="./lowres/00833_005.jpg" alt="Porst Colorfilm N 21 126 film box leaflet" loading="lazy" width="254" height="500">
+</a>
+
+
+`UUID: 3c39108503624aa5802c5cf52dfc017a`↓
+
+<a href="./archive/00833_006.jpg" target="_blank">
+	<img src="./lowres/00833_006.jpg" alt="Porst Colorfilm N 21 126 film box leaflet" loading="lazy" width="254" height="500">
+</a>
+
+
+`UUID: b48d2f6b617e47d88cb58b15a52c62b9`↓
+
+<a href="./archive/00833_007.jpg" target="_blank">
+	<img src="./lowres/00833_007.jpg" alt="Porst Colorfilm N 21 126 film cartridge" loading="lazy" width="500" height="374">
+</a>
+
+
+`UUID: 4ef24df6b3af4a48bd2e48557f5e2314`↓
+
+<a href="./archive/00833_008.jpg" target="_blank">
+	<img src="./lowres/00833_008.jpg" alt="Porst Colorfilm N 21 126 film cartridge" loading="lazy" width="500" height="500">
+</a>
+
 #### Premium Super XG (ref: 8ccd)
 
 ```
@@ -17063,19 +17275,19 @@ UUID  : 46037fb6c55244b6ae47c55d0e454bf8
 Rank  Username                  Contributions    Rank  Username                  Contributions
 ----------------------------------------------    ----------------------------------------------
 1     dekuNukem                 343              37    Rafa Laguillo             8
-2     Luci 101                  102              38    @toastergod101            7
+2     Luci 101                  106              38    @toastergod101            7
 3     @ellafridalindblom        79               39    @filmfotofella            7
 4     @Hol.m35                  75               40    dzindevis                 7
 5     @photos.by.qi             72               41    GreatGizmo74              6
 6     Pelicram                  71               42    nick                      6
 7     nyctomanica               70               43    Greg                      6
 8     @recycling.film           69               44    @gregrouxphotography      5
-9     Dialupdude                44               45    Tobias                    5
+9     Dialupdude                46               45    Tobias                    5
 10    CaptainAgman              44               46    @janjuudas                5
-11    Mauphoto                  28               47    DaFujiDude                5
-12    The Compartmentalist      24               48    Henry Gunn                4
-13    Chrisbes                  22               49    TheSelousScout            4
-14    Kristof Lemp              21               50    Vince Costello            4
+11    Kristof Lemp              36               47    DaFujiDude                5
+12    Mauphoto                  28               48    Henry Gunn                4
+13    The Compartmentalist      24               49    TheSelousScout            4
+14    Chrisbes                  22               50    Vince Costello            4
 15    kaimon                    20               51    Rhiannon                  4
 16    benjaminbeeroll           20               52    @sachynmital              3
 17    @ob.skura                 19               53    @shotbyliampewpew         3

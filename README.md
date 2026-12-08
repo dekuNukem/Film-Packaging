@@ -30,8 +30,8 @@ This project is **fully open-source**. [`[GitHub Repo]`](https://github.com/deku
 
 ```
 Last Updated: Dec 08 2026
-Unique items: 825
-Total scans : 1485
+Unique items: 833
+Total scans : 1506
 ```
 
 Or Sort by...
@@ -54,19 +54,19 @@ Or Sort by...
 Rank  Username                  Contributions    Rank  Username                  Contributions
 ----------------------------------------------    ----------------------------------------------
 1     dekuNukem                 343              37    Rafa Laguillo             8
-2     Luci 101                  102              38    @toastergod101            7
+2     Luci 101                  106              38    @toastergod101            7
 3     @ellafridalindblom        79               39    @filmfotofella            7
 4     @Hol.m35                  75               40    dzindevis                 7
 5     @photos.by.qi             72               41    GreatGizmo74              6
 6     Pelicram                  71               42    nick                      6
 7     nyctomanica               70               43    Greg                      6
 8     @recycling.film           69               44    @gregrouxphotography      5
-9     Dialupdude                44               45    Tobias                    5
+9     Dialupdude                46               45    Tobias                    5
 10    CaptainAgman              44               46    @janjuudas                5
-11    Mauphoto                  28               47    DaFujiDude                5
-12    The Compartmentalist      24               48    Henry Gunn                4
-13    Chrisbes                  22               49    TheSelousScout            4
-14    Kristof Lemp              21               50    Vince Costello            4
+11    Kristof Lemp              36               47    DaFujiDude                5
+12    Mauphoto                  28               48    Henry Gunn                4
+13    The Compartmentalist      24               49    TheSelousScout            4
+14    Chrisbes                  22               50    Vince Costello            4
 15    kaimon                    20               51    Rhiannon                  4
 16    benjaminbeeroll           20               52    @sachynmital              3
 17    @ob.skura                 19               53    @shotbyliampewpew         3
@@ -95,11 +95,19 @@ Rank  Username                  Contributions    Rank  Username                 
 
 ```
 2026-12-08
+  - Dialupdude: Fujifilm Fujichrome Velvia 100
+  - Dialupdude: Fujifilm Fujichrome Velvia 50
+  - Kristof Lemp: Fujifilm Fujicolor Natura 1600
   - Kristof Lemp: Kodak BG-4
+  - Kristof Lemp: Kodak Ektacolor Pro Gold 1000
   - Kristof Lemp: Kodak T-MAX 400 Pro
   - Kristof Lemp: Kodak Vericolor II 4108
   - Kristof Lemp: Konica SuperSR 200
   - Kristof Lemp: Konica Minolta VX100 Super
+  - Kristof Lemp: Porst Color Super CN
+  - Kristof Lemp: Porst Colorfilm N 21
+  - Luci 101: Agfa Isopan Super Special Film
+  - Luci 101: Kodak Kodacolor II
 
 2026-12-03
   - DaFujiDude: Agfa Agfapan APX 100

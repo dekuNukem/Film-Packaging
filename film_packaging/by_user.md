@@ -16,8 +16,8 @@ Want to contribute? [Check out the guidelines!](../contribution_guide.md)
 
 ```
 Last Updated: Dec 08 2026
-Unique items: 825
-Total scans : 1485
+Unique items: 833
+Total scans : 1506
 ```
 
 -----
@@ -346,6 +346,8 @@ Total scans : 1485
 - [[Dialupdude] 1Shot Fun Shooter Flash (ref: 31aa)](#dialupdude-1shot-fun-shooter-flash-ref-31aa)
 - [[Dialupdude] Ferrania Solaris FH Plus (ref: a505)](#dialupdude-ferrania-solaris-fh-plus-ref-a505)
 - [[Dialupdude] Fujifilm 400 Speed Film (ref: 7f19)](#dialupdude-fujifilm-400-speed-film-ref-7f19)
+- [[Dialupdude] Fujifilm Fujichrome Velvia 100 (ref: ad14)](#dialupdude-fujifilm-fujichrome-velvia-100-ref-ad14)
+- [[Dialupdude] Fujifilm Fujichrome Velvia 50 (ref: a73a)](#dialupdude-fujifilm-fujichrome-velvia-50-ref-a73a)
 - [[Dialupdude] Fujifilm Nexia (ref: 2c29)](#dialupdude-fujifilm-nexia-ref-2c29)
 - [[Dialupdude] Fujifilm Nexia A200 (ref: 43c0)](#dialupdude-fujifilm-nexia-a200-ref-43c0)
 - [[Dialupdude] Fujifilm Simple Ace (ref: 17e6)](#dialupdude-fujifilm-simple-ace-ref-17e6)
@@ -385,17 +387,23 @@ Total scans : 1485
 - [[Kraksen] MarixFilm Professional Negative Movie Color Film (ref: c457)](#kraksen-marixfilm-professional-negative-movie-color-film-ref-c457)
 - [[Kraksen] Stavanger Foto Frontier (ref: c51e)](#kraksen-stavanger-foto-frontier-ref-c51e)
 - [[Kristof Lemp] Fujifilm Fujichrome 100ix (ref: 9fb4)](#kristof-lemp-fujifilm-fujichrome-100ix-ref-9fb4)
+- [[Kristof Lemp] Fujifilm Fujicolor Natura 1600 (ref: 9082)](#kristof-lemp-fujifilm-fujicolor-natura-1600-ref-9082)
 - [[Kristof Lemp] Kodak BG-4 (ref: 2909)](#kristof-lemp-kodak-bg-4-ref-2909)
+- [[Kristof Lemp] Kodak Ektacolor Pro Gold 1000 (ref: 1856)](#kristof-lemp-kodak-ektacolor-pro-gold-1000-ref-1856)
 - [[Kristof Lemp] Kodak T-MAX 400 Pro (ref: e9cd)](#kristof-lemp-kodak-t-max-400-pro-ref-e9cd)
 - [[Kristof Lemp] Kodak Vericolor II 4108 (ref: fba0)](#kristof-lemp-kodak-vericolor-ii-4108-ref-fba0)
 - [[Kristof Lemp] Konica SuperSR 200 (ref: c3a5)](#kristof-lemp-konica-supersr-200-ref-c3a5)
 - [[Kristof Lemp] Konica Minolta VX100 Super (ref: e9a4)](#kristof-lemp-konica-minolta-vx100-super-ref-e9a4)
+- [[Kristof Lemp] Porst Color Super CN (ref: b1ed)](#kristof-lemp-porst-color-super-cn-ref-b1ed)
+- [[Kristof Lemp] Porst Colorfilm N 21 (ref: e8a1)](#kristof-lemp-porst-colorfilm-n-21-ref-e8a1)
 - [[Luci 101] Agfa AgfaChrome 100RS (ref: 2c42)](#luci-101-agfa-agfachrome-100rs-ref-2c42)
 - [[Luci 101] Agfa AgfaChrome 50 S (ref: eb28)](#luci-101-agfa-agfachrome-50-s-ref-eb28)
+- [[Luci 101] Agfa Isopan Super Special Film (ref: aac6)](#luci-101-agfa-isopan-super-special-film-ref-aac6)
 - [[Luci 101] Foton Fotopan CD (ref: 6ba7)](#luci-101-foton-fotopan-cd-ref-6ba7)
 - [[Luci 101] Foton Mikrofilm Negatywowy Super Orto (ref: 003e)](#luci-101-foton-mikrofilm-negatywowy-super-orto-ref-003e)
 - [[Luci 101] Foton Super Orto (ref: 050b)](#luci-101-foton-super-orto-ref-050b)
 - [[Luci 101] Gevaert Panchro Super (ref: fd4c)](#luci-101-gevaert-panchro-super-ref-fd4c)
+- [[Luci 101] Kodak Kodacolor II (ref: 5c45)](#luci-101-kodak-kodacolor-ii-ref-5c45)
 - [[Luci 101] Kodak Kodacolor II (ref: 8dcf)](#luci-101-kodak-kodacolor-ii-ref-8dcf)
 - [[Luci 101] ORWO DK5 (ref: e815)](#luci-101-orwo-dk5-ref-e815)
 - [[Luci 101] ORWO DK5 (ref: a2dd)](#luci-101-orwo-dk5-ref-a2dd)
@@ -6503,6 +6511,34 @@ UUID  : fbe4ce2683e744b1b2ffae6b1c767f19
 	<img src="./lowres/00651_000.jpg" alt="Fujifilm 400 Speed Film 35mm film box outside" loading="lazy" width="415" height="500">
 </a>
 
+#### [Dialupdude] Fujifilm Fujichrome Velvia 100 (ref: ad14)
+
+```
+Format: 35mm         |  Process : E-6     
+ISO   : 100          |  Expiry  : 2028-06 
+Type  : Single Pack  |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Dialupdude
+UUID  : fbd463c4570c4b91a5a090aea13ead14
+```
+
+<a href="./archive/00834_000.jpg" target="_blank">
+	<img src="./lowres/00834_000.jpg" alt="Fujifilm Fujichrome Velvia 100 35mm film box outside" loading="lazy" width="425" height="500">
+</a>
+
+#### [Dialupdude] Fujifilm Fujichrome Velvia 50 (ref: a73a)
+
+```
+Format: 35mm         |  Process : E-6     
+ISO   : 50           |  Expiry  : 2028-02 
+Type  : Single Pack  |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Dialupdude
+UUID  : 1974745503d74dcc9b73e13fb4a3a73a
+```
+
+<a href="./archive/00835_000.jpg" target="_blank">
+	<img src="./lowres/00835_000.jpg" alt="Fujifilm Fujichrome Velvia 50 35mm film box outside" loading="lazy" width="437" height="500">
+</a>
+
 #### [Dialupdude] Fujifilm Nexia (ref: 2c29)
 
 ```
@@ -7301,6 +7337,20 @@ UUID  : 2a1bac6a8b61403ca0161b7471449fb4
 	<img src="./lowres/00739_005.jpg" alt="Fujifilm Fujichrome 100ix APS film box leaflet" loading="lazy" width="277" height="500">
 </a>
 
+#### [Kristof Lemp] Fujifilm Fujicolor Natura 1600 (ref: 9082)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 400          |  Expiry  : 2012-12 
+Type  : Multi-Pack-5 |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 8c4d3a99284b4a41a36b3aaaf00f9082
+```
+
+<a href="./archive/00831_000.jpg" target="_blank">
+	<img src="./lowres/00831_000.jpg" alt="Fujifilm Fujicolor Natura 1600 120 film box outside" loading="lazy" width="500" height="236">
+</a>
+
 #### [Kristof Lemp] Kodak BG-4 (ref: 2909)
 
 ```
@@ -7314,6 +7364,35 @@ Notes : Photographic paper
 
 <a href="./archive/00827_000.jpg" target="_blank">
 	<img src="./lowres/00827_000.jpg" alt="Kodak BG-4 6.5x9cm film box outside" loading="lazy" width="500" height="384">
+</a>
+
+#### [Kristof Lemp] Kodak Ektacolor Pro Gold 1000 (ref: 1856)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 1000         |  Expiry  : 1999-10 
+Type  : Single Pack  |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 761b55efbdcd489f9249f8f4bb2f1856
+Notes : GPZ
+```
+
+<a href="./archive/00830_000.jpg" target="_blank">
+	<img src="./lowres/00830_000.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film box outside" loading="lazy" width="500" height="481">
+</a>
+
+
+`UUID: 19d3cd93a2ac4b77ba3984f7dce937cf`↓
+
+<a href="./archive/00830_001.jpg" target="_blank">
+	<img src="./lowres/00830_001.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film box inside" loading="lazy" width="500" height="481">
+</a>
+
+
+`UUID: 12e1c0b1780f4a229a60f563364703af`↓
+
+<a href="./archive/00830_002.jpg" target="_blank">
+	<img src="./lowres/00830_002.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film cartridge" loading="lazy" width="375" height="500">
 </a>
 
 #### [Kristof Lemp] Kodak T-MAX 400 Pro (ref: e9cd)
@@ -7442,6 +7521,97 @@ UUID  : 63bd9d1ea9274fd0bd1fa6649a71e9a4
 	<img src="./lowres/00828_001.jpg" alt="Konica Minolta VX100 Super 35mm film box inside" loading="lazy" width="376" height="499">
 </a>
 
+#### [Kristof Lemp] Porst Color Super CN (ref: b1ed)
+
+```
+Format: 35mm         |  Process : C-41    
+ISO   : 200          |  Expiry  : 1993-09 
+Type  : Refill       |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 766bd9289c704b15b30c8d09d5cdb1ed
+```
+
+<a href="./archive/00832_000.jpg" target="_blank">
+	<img src="./lowres/00832_000.jpg" alt="Porst Color Super CN 35mm film box outside" loading="lazy" width="412" height="499">
+</a>
+
+
+`UUID: c080ee79c0e540018b7a46e1c6714883`↓
+
+<a href="./archive/00832_001.jpg" target="_blank">
+	<img src="./lowres/00832_001.jpg" alt="Porst Color Super CN 35mm film cartridge" loading="lazy" width="500" height="500">
+</a>
+
+#### [Kristof Lemp] Porst Colorfilm N 21 (ref: e8a1)
+
+```
+Format: 126          |  Process : C-41    
+ISO   : 100          |  Expiry  : 1986-06 
+Type  : Single Pack  |  Quantity: 24 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : ea1573c5927445bab1d43a00e7f7e8a1
+```
+
+<a href="./archive/00833_000.jpg" target="_blank">
+	<img src="./lowres/00833_000.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="375" height="500">
+</a>
+
+
+`UUID: 6239548075074a94a9ca811ebe9e240b`↓
+
+<a href="./archive/00833_001.jpg" target="_blank">
+	<img src="./lowres/00833_001.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="375" height="500">
+</a>
+
+
+`UUID: 1f49692570c24f18837ae53477390a2a`↓
+
+<a href="./archive/00833_002.jpg" target="_blank">
+	<img src="./lowres/00833_002.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: 9f4ab003f1db4e769b645a5af2fb86a2`↓
+
+<a href="./archive/00833_003.jpg" target="_blank">
+	<img src="./lowres/00833_003.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: c2808c2a516841e2907449c526dd0e4f`↓
+
+<a href="./archive/00833_004.jpg" target="_blank">
+	<img src="./lowres/00833_004.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="375">
+</a>
+
+
+`UUID: e0adeebcddaa4d92b6578bc8727cd612`↓
+
+<a href="./archive/00833_005.jpg" target="_blank">
+	<img src="./lowres/00833_005.jpg" alt="Porst Colorfilm N 21 126 film box leaflet" loading="lazy" width="254" height="500">
+</a>
+
+
+`UUID: 3c39108503624aa5802c5cf52dfc017a`↓
+
+<a href="./archive/00833_006.jpg" target="_blank">
+	<img src="./lowres/00833_006.jpg" alt="Porst Colorfilm N 21 126 film box leaflet" loading="lazy" width="254" height="500">
+</a>
+
+
+`UUID: b48d2f6b617e47d88cb58b15a52c62b9`↓
+
+<a href="./archive/00833_007.jpg" target="_blank">
+	<img src="./lowres/00833_007.jpg" alt="Porst Colorfilm N 21 126 film cartridge" loading="lazy" width="500" height="374">
+</a>
+
+
+`UUID: 4ef24df6b3af4a48bd2e48557f5e2314`↓
+
+<a href="./archive/00833_008.jpg" target="_blank">
+	<img src="./lowres/00833_008.jpg" alt="Porst Colorfilm N 21 126 film cartridge" loading="lazy" width="500" height="500">
+</a>
+
 #### [Luci 101] Agfa AgfaChrome 100RS (ref: 2c42)
 
 ```
@@ -7545,6 +7715,20 @@ UUID  : 614f88677713446992d710403ec5eb28
 
 <a href="./archive/00566_005.jpg" target="_blank">
 	<img src="./lowres/00566_005.jpg" alt="Agfa AgfaChrome 50 S 120 film box leaflet" loading="lazy" width="486" height="500">
+</a>
+
+#### [Luci 101] Agfa Isopan Super Special Film (ref: aac6)
+
+```
+Format: 120          |  Process : BW      
+ISO   : 100          |  Expiry  : 1958-07 
+Type  : Refill       |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Luci 101
+UUID  : ef594441d5a042b69bea024e784faac6
+```
+
+<a href="./archive/00837_000.jpg" target="_blank">
+	<img src="./lowres/00837_000.jpg" alt="Agfa Isopan Super Special Film 120 film box outside" loading="lazy" width="500" height="376">
 </a>
 
 #### [Luci 101] Foton Fotopan CD (ref: 6ba7)
@@ -7685,6 +7869,34 @@ UUID  : 6a8186f72d304b3c84ff8ffa7935fd4c
 
 <a href="./archive/00626_008.jpg" target="_blank">
 	<img src="./lowres/00626_008.jpg" alt="Gevaert Panchro Super 8mm film box leaflet" loading="lazy" width="234" height="500">
+</a>
+
+#### [Luci 101] Kodak Kodacolor II (ref: 5c45)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 100          |  Expiry  : 1979-07 
+Type  : Single Pack  |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Luci 101
+UUID  : 6296c0e85f3148779ef392d73bdd5c45
+```
+
+<a href="./archive/00836_000.jpg" target="_blank">
+	<img src="./lowres/00836_000.jpg" alt="Kodak Kodacolor II 120 film box outside" loading="lazy" width="496" height="499">
+</a>
+
+
+`UUID: 8368a17e42be40dfb91e2cbf11feacd0`↓
+
+<a href="./archive/00836_001.jpg" target="_blank">
+	<img src="./lowres/00836_001.jpg" alt="Kodak Kodacolor II 120 film box leaflet" loading="lazy" width="218" height="500">
+</a>
+
+
+`UUID: c489b52eebf44b388a0da244217410cc`↓
+
+<a href="./archive/00836_002.jpg" target="_blank">
+	<img src="./lowres/00836_002.jpg" alt="Kodak Kodacolor II 120 film box leaflet" loading="lazy" width="218" height="500">
 </a>
 
 #### [Luci 101] Kodak Kodacolor II (ref: 8dcf)
@@ -17063,19 +17275,19 @@ UUID  : e54ce68c797b4846b9aee3f5818ecb58
 Rank  Username                  Contributions    Rank  Username                  Contributions
 ----------------------------------------------    ----------------------------------------------
 1     dekuNukem                 343              37    Rafa Laguillo             8
-2     Luci 101                  102              38    @toastergod101            7
+2     Luci 101                  106              38    @toastergod101            7
 3     @ellafridalindblom        79               39    @filmfotofella            7
 4     @Hol.m35                  75               40    dzindevis                 7
 5     @photos.by.qi             72               41    GreatGizmo74              6
 6     Pelicram                  71               42    nick                      6
 7     nyctomanica               70               43    Greg                      6
 8     @recycling.film           69               44    @gregrouxphotography      5
-9     Dialupdude                44               45    Tobias                    5
+9     Dialupdude                46               45    Tobias                    5
 10    CaptainAgman              44               46    @janjuudas                5
-11    Mauphoto                  28               47    DaFujiDude                5
-12    The Compartmentalist      24               48    Henry Gunn                4
-13    Chrisbes                  22               49    TheSelousScout            4
-14    Kristof Lemp              21               50    Vince Costello            4
+11    Kristof Lemp              36               47    DaFujiDude                5
+12    Mauphoto                  28               48    Henry Gunn                4
+13    The Compartmentalist      24               49    TheSelousScout            4
+14    Chrisbes                  22               50    Vince Costello            4
 15    kaimon                    20               51    Rhiannon                  4
 16    benjaminbeeroll           20               52    @sachynmital              3
 17    @ob.skura                 19               53    @shotbyliampewpew         3
