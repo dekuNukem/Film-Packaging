@@ -127,7 +127,7 @@ Rank  Username                  Contributions    Rank  Username                 
   - CaptainAgman: Kodak Gold Ultra
   - CaptainAgman: Konica VX 200
   - CaptainAgman: Lucky C200
-  - CaptainAgman: Orwo NP20
+  - CaptainAgman: ORWO NP20
   - CaptainAgman: Rollei RPX 25
   - CaptainAgman: Scotch Scotch Color EXL 100
   - CaptainAgman: Silberra P100
@@ -148,7 +148,7 @@ Rank  Username                  Contributions    Rank  Username                 
   - CaptainAgman: Tasma Foto 130
   - CaptainAgman: Tasma Foto 64
   - Ensign Expendable: Ansco Super Hypan Film
-  - SimonTheSenpai: Adox Scala 50
+  - SimonTheSenpai: ADOX Scala 50
   - SimonTheSenpai: Harman Phoenix 125
   - SimonTheSenpai: Mr. Negative Black Market
   - SimonTheSenpai: Mr. Negative Cash Only

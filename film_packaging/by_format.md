@@ -252,7 +252,7 @@ Total scans : 1506
 - [[35mm] ADOX HR 50 (ref: 4da7)](#35mm-adox-hr-50-ref-4da7)
 - [[35mm] ADOX KB 17 (ref: 88a5)](#35mm-adox-kb-17-ref-88a5)
 - [[35mm] ADOX KB17 (ref: 2c95)](#35mm-adox-kb17-ref-2c95)
-- [[35mm] Adox Scala 50 (ref: c320)](#35mm-adox-scala-50-ref-c320)
+- [[35mm] ADOX Scala 50 (ref: c320)](#35mm-adox-scala-50-ref-c320)
 - [[35mm] Agfa APX (ref: 5276)](#35mm-agfa-apx-ref-5276)
 - [[35mm] Agfa APX 200 (ref: 9165)](#35mm-agfa-apx-200-ref-9165)
 - [[35mm] Agfa APX 400 (ref: 379a)](#35mm-agfa-apx-400-ref-379a)
@@ -634,6 +634,7 @@ Total scans : 1506
 - [[35mm] ORWO Chrom UT21 (ref: 3fd5)](#35mm-orwo-chrom-ut21-ref-3fd5)
 - [[35mm] ORWO DK5 (ref: e815)](#35mm-orwo-dk5-ref-e815)
 - [[35mm] ORWO NP 20 SL (ref: b16c)](#35mm-orwo-np-20-sl-ref-b16c)
+- [[35mm] ORWO NP20 (ref: fc4a)](#35mm-orwo-np20-ref-fc4a)
 - [[35mm] ORWO NP22 (ref: 5437)](#35mm-orwo-np22-ref-5437)
 - [[35mm] ORWO ORWO Color PC7 (ref: 08f0)](#35mm-orwo-orwo-color-pc7-ref-08f0)
 - [[35mm] ORWO OrwoChrom UT18 (ref: 81b7)](#35mm-orwo-orwochrom-ut18-ref-81b7)
@@ -647,7 +648,6 @@ Total scans : 1506
 - [[35mm] Optik Oldschool OptiColour 200 (ref: a7c9)](#35mm-optik-oldschool-opticolour-200-ref-a7c9)
 - [[35mm] Optik Oldschool OptiMono 100 (ref: 312c)](#35mm-optik-oldschool-optimono-100-ref-312c)
 - [[35mm] Optik Oldschool SantaColor (ref: dd85)](#35mm-optik-oldschool-santacolor-ref-dd85)
-- [[35mm] Orwo NP20 (ref: fc4a)](#35mm-orwo-np20-ref-fc4a)
 - [[35mm] PandaCamera DoubleX (ref: a290)](#35mm-pandacamera-doublex-ref-a290)
 - [[35mm] Perutz CR 100 (ref: b5df)](#35mm-perutz-cr-100-ref-b5df)
 - [[35mm] Perutz Peromnia 21 (ref: fa4a)](#35mm-perutz-peromnia-21-ref-fa4a)
@@ -5747,7 +5747,7 @@ UUID  : 14047842e1a641268bfd4d01fcf02c95
 	<img src="./lowres/00065_001.jpg" alt="ADOX KB17 35mm film box inside" loading="lazy" width="500" height="418">
 </a>
 
-#### [35mm] Adox Scala 50 (ref: c320)
+#### [35mm] ADOX Scala 50 (ref: c320)
 
 ```
 Format: 35mm         |  Process : BW      
@@ -5758,14 +5758,14 @@ UUID  : 3a02c0e5438c4032a85f8acf19abc320
 ```
 
 <a href="./archive/00819_000.jpg" target="_blank">
-	<img src="./lowres/00819_000.jpg" alt="Adox Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
+	<img src="./lowres/00819_000.jpg" alt="ADOX Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
 </a>
 
 
 `UUID: 5f7a25c663ff4de288976d3fea0e2956`↓
 
 <a href="./archive/00819_001.jpg" target="_blank">
-	<img src="./lowres/00819_001.jpg" alt="Adox Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
+	<img src="./lowres/00819_001.jpg" alt="ADOX Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
 </a>
 
 #### [35mm] Agfa APX (ref: 5276)
@@ -12729,6 +12729,20 @@ UUID  : 9791c2074fdd4340a1463312ed77b16c
 	<img src="./lowres/00163_000.jpg" alt="ORWO NP 20 SL 35mm film box outside" loading="lazy" width="500" height="489">
 </a>
 
+#### [35mm] ORWO NP20 (ref: fc4a)
+
+```
+Format: 35mm         |  Process : BW      
+ISO   : 80           |  Expiry  : Unknown 
+Type  : Refill       |  Quantity: 36 exp  
+Added : 2026-11-09   |  Author  : CaptainAgman
+UUID  : 0e700f279e354b36b7ba1ebbfc95fc4a
+```
+
+<a href="./archive/00792_000.jpg" target="_blank">
+	<img src="./lowres/00792_000.jpg" alt="ORWO NP20 35mm film box outside" loading="lazy" width="500" height="461">
+</a>
+
 #### [35mm] ORWO NP22 (ref: 5437)
 
 ```
@@ -13042,20 +13056,6 @@ UUID  : bc9726f8d278473591afb78fc49bdd85
 
 <a href="./archive/00505_000.jpg" target="_blank">
 	<img src="./lowres/00505_000.jpg" alt="Optik Oldschool SantaColor 35mm film box outside" loading="lazy" width="500" height="478">
-</a>
-
-#### [35mm] Orwo NP20 (ref: fc4a)
-
-```
-Format: 35mm         |  Process : BW      
-ISO   : 80           |  Expiry  : Unknown 
-Type  : Refill       |  Quantity: 36 exp  
-Added : 2026-11-09   |  Author  : CaptainAgman
-UUID  : 0e700f279e354b36b7ba1ebbfc95fc4a
-```
-
-<a href="./archive/00792_000.jpg" target="_blank">
-	<img src="./lowres/00792_000.jpg" alt="Orwo NP20 35mm film box outside" loading="lazy" width="500" height="461">
 </a>
 
 #### [35mm] PandaCamera DoubleX (ref: a290)

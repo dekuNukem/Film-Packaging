@@ -40,7 +40,7 @@ Total scans : 1506
 - [[2026-12-02] Polaroid B&W 600 Film (ref: e099)](#2026-12-02-polaroid-b-w-600-film-ref-e099)
 - [[2026-11-09] Harman Phoenix 125 (ref: 75a6)](#2026-11-09-harman-phoenix-125-ref-75a6)
 - [[2026-11-09] Harman Phoenix 125 (ref: 1ce9)](#2026-11-09-harman-phoenix-125-ref-1ce9)
-- [[2026-11-09] Adox Scala 50 (ref: c320)](#2026-11-09-adox-scala-50-ref-c320)
+- [[2026-11-09] ADOX Scala 50 (ref: c320)](#2026-11-09-adox-scala-50-ref-c320)
 - [[2026-11-09] Mr. Negative Tattoo Flash (ref: 2287)](#2026-11-09-mr-negative-tattoo-flash-ref-2287)
 - [[2026-11-09] Mr. Negative Cash Only (ref: 84fc)](#2026-11-09-mr-negative-cash-only-ref-84fc)
 - [[2026-11-09] Ansco Super Hypan Film (ref: e496)](#2026-11-09-ansco-super-hypan-film-ref-e496)
@@ -67,7 +67,7 @@ Total scans : 1506
 - [[2026-11-09] Tasma Foto 64 (ref: 7f21)](#2026-11-09-tasma-foto-64-ref-7f21)
 - [[2026-11-09] Tasma Foto 130 (ref: 59f3)](#2026-11-09-tasma-foto-130-ref-59f3)
 - [[2026-11-09] Bureau for the Propaganda of Soviet Film Art Positive Photo Film (ref: 5073)](#2026-11-09-bureau-for-the-propaganda-of-soviet-film-art-positive-photo-film-ref-5073)
-- [[2026-11-09] Orwo NP20 (ref: fc4a)](#2026-11-09-orwo-np20-ref-fc4a)
+- [[2026-11-09] ORWO NP20 (ref: fc4a)](#2026-11-09-orwo-np20-ref-fc4a)
 - [[2026-11-09] Lucky C200 (ref: faae)](#2026-11-09-lucky-c200-ref-faae)
 - [[2026-11-09] Konica VX 200 (ref: 8578)](#2026-11-09-konica-vx-200-ref-8578)
 - [[2026-11-09] Kodak ColorPlus (ref: 8c4b)](#2026-11-09-kodak-colorplus-ref-8c4b)
@@ -1299,10 +1299,10 @@ UUID  : 1638fc475eca455e99bc2c658d081ce9
 `UUID: 5f7a25c663ff4de288976d3fea0e2956`↓
 
 <a href="./archive/00819_001.jpg" target="_blank">
-	<img src="./lowres/00819_001.jpg" alt="Adox Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
+	<img src="./lowres/00819_001.jpg" alt="ADOX Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
 </a>
 
-#### [2026-11-09] Adox Scala 50 (ref: c320)
+#### [2026-11-09] ADOX Scala 50 (ref: c320)
 
 ```
 Format: 35mm         |  Process : BW      
@@ -1313,7 +1313,7 @@ UUID  : 3a02c0e5438c4032a85f8acf19abc320
 ```
 
 <a href="./archive/00819_000.jpg" target="_blank">
-	<img src="./lowres/00819_000.jpg" alt="Adox Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
+	<img src="./lowres/00819_000.jpg" alt="ADOX Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
 </a>
 
 #### [2026-11-09] Mr. Negative Tattoo Flash (ref: 2287)
@@ -1737,7 +1737,7 @@ Notes : Бюро пропаганды советского киноискусс�
 	<img src="./lowres/00793_000.jpg" alt="Bureau for the Propaganda of Soviet Film Art Positive Photo Film 35mm film box outside" loading="lazy" width="500" height="394">
 </a>
 
-#### [2026-11-09] Orwo NP20 (ref: fc4a)
+#### [2026-11-09] ORWO NP20 (ref: fc4a)
 
 ```
 Format: 35mm         |  Process : BW      
@@ -1748,7 +1748,7 @@ UUID  : 0e700f279e354b36b7ba1ebbfc95fc4a
 ```
 
 <a href="./archive/00792_000.jpg" target="_blank">
-	<img src="./lowres/00792_000.jpg" alt="Orwo NP20 35mm film box outside" loading="lazy" width="500" height="461">
+	<img src="./lowres/00792_000.jpg" alt="ORWO NP20 35mm film box outside" loading="lazy" width="500" height="461">
 </a>
 
 

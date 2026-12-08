@@ -1424,7 +1424,7 @@ index,sub_index,item_type,brand,product,film_format,film_speed_iso,process,expir
 790,1,film_box_inside,Konica,VX 200,35mm,200,C-41,200310,1794226341,c0d881843e6433dd8720948212a53981,2fdf8c6cf96a4c1e967bbe4b87f51cf7,00790_001.jpg,CaptainAgman,,Single Pack,12,exp
 791,0,film_box_outside,Lucky,C200,35mm,200,C-41,202802,1794226411,3a79bc46dbdd9eda9ac58431ad89e727,42a87df7b7af411488e419c49eaafaae,00791_000.jpg,CaptainAgman,,Single Pack,36,exp
 791,1,film_box_inside,Lucky,C200,35mm,200,C-41,202802,1794226412,a659faf3a6ef4693d5a2b7e3856be137,2b4e6aab080f40ccae2a402a84b846ef,00791_001.jpg,CaptainAgman,,Single Pack,36,exp
-792,0,film_box_outside,Orwo,NP20,35mm,80,BW,Unknown,1794226569,5da0e2f2890be835017a76285b46e51b,0e700f279e354b36b7ba1ebbfc95fc4a,00792_000.jpg,CaptainAgman,,Refill,36,exp
+792,0,film_box_outside,ORWO,NP20,35mm,80,BW,Unknown,1794226569,5da0e2f2890be835017a76285b46e51b,0e700f279e354b36b7ba1ebbfc95fc4a,00792_000.jpg,CaptainAgman,,Refill,36,exp
 793,0,film_box_outside,Bureau for the Propaganda of Soviet Film Art,Positive Photo Film,35mm,1,Unknown,196208,1794226844,3d8668d4c9ea3fe479515f42bf3051f7,8edf5c4245dd47b2b44eb09714705073,00793_000.jpg,CaptainAgman,Бюро пропаганды советского киноискусства,Single Pack,36,exp
 794,0,film_box_outside,Tasma,Foto 130,35mm,160,BW,198802,1794227080,38d8736f26e4d37e575b9b3b86cca1b1,c6572e7191144f208bd65b3b1bd159f3,00794_000.jpg,CaptainAgman,,Refill,36,exp
 795,0,film_box_outside,Tasma,Foto 64,35mm,64,BW,199105,1794227151,71b247d65b4d8b2b03f849a32c9a5f4c,c6b08ccfb59a43118cb3dd3ea11e7f21,00795_000.jpg,CaptainAgman,,Refill,36,exp
@@ -1459,8 +1459,8 @@ index,sub_index,item_type,brand,product,film_format,film_speed_iso,process,expir
 816,2,film_box_leaflet,Ansco,Super Hypan Film,120,500,BW,196501,1794229865,6c130f7dff037af9a3551b21f4607835,052a43fdf4654d30b35048924b24810a,00816_002.jpg,Ensign Expendable,,Single Pack,N/A,
 817,0,film_box_outside,Mr. Negative,Cash Only,35mm,100,BW,Unknown,1794230171,3e585b9dee14564b6492d893f0a9a2e6,ad46387f55ff47769c36aa64f47284fc,00817_000.jpg,SimonTheSenpai,,Single Pack,36,exp
 818,0,film_box_outside,Mr. Negative,Tattoo Flash,35mm,200,C-41,Unknown,1794230350,ec6774ff6eaf50966853c289b2beba13,8015b195ced649c4a2f2a854a5842287,00818_000.jpg,SimonTheSenpai,,Single Pack,36,exp
-819,0,film_box_outside,Adox,Scala 50,35mm,50,BW,202710,1794230442,2b1793b47719e90bd40b4cd4196f7efd,3a02c0e5438c4032a85f8acf19abc320,00819_000.jpg,SimonTheSenpai,,Single Pack,36,exp
-819,1,film_box_inside,Adox,Scala 50,35mm,50,BW,202710,1794230447,17b5c4cb81e0c574aabfaa1b84421467,5f7a25c663ff4de288976d3fea0e2956,00819_001.jpg,SimonTheSenpai,,Single Pack,36,exp
+819,0,film_box_outside,ADOX,Scala 50,35mm,50,BW,202710,1794230442,2b1793b47719e90bd40b4cd4196f7efd,3a02c0e5438c4032a85f8acf19abc320,00819_000.jpg,SimonTheSenpai,,Single Pack,36,exp
+819,1,film_box_inside,ADOX,Scala 50,35mm,50,BW,202710,1794230447,17b5c4cb81e0c574aabfaa1b84421467,5f7a25c663ff4de288976d3fea0e2956,00819_001.jpg,SimonTheSenpai,,Single Pack,36,exp
 820,0,film_box_outside,Harman,Phoenix 125,35mm,125,C-41,202807,1794230541,660553dcfef5bf86c4b70d7de5999013,1638fc475eca455e99bc2c658d081ce9,00820_000.jpg,SimonTheSenpai,,Single Pack,36,exp
 820,1,film_box_inside,Harman,Phoenix 125,35mm,125,C-41,202807,1794230543,b305712c225a86cce3ae052c6f849788,1c353bbab444460ea7af5c1c94afd136,00820_001.jpg,SimonTheSenpai,,Single Pack,36,exp
 821,0,film_box_outside,Harman,Phoenix 125,120,125,C-41,202808,1794230629,37efa68c8a303e136a7d2ab1f999bff3,f637985584914a30947865b362db75a6,00821_000.jpg,SimonTheSenpai,,Single Pack,N/A,

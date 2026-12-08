@@ -296,7 +296,7 @@ Total scans : 1506
 - [[CaptainAgman] Kodak Gold Ultra (ref: 8073)](#captainagman-kodak-gold-ultra-ref-8073)
 - [[CaptainAgman] Konica VX 200 (ref: 8578)](#captainagman-konica-vx-200-ref-8578)
 - [[CaptainAgman] Lucky C200 (ref: faae)](#captainagman-lucky-c200-ref-faae)
-- [[CaptainAgman] Orwo NP20 (ref: fc4a)](#captainagman-orwo-np20-ref-fc4a)
+- [[CaptainAgman] ORWO NP20 (ref: fc4a)](#captainagman-orwo-np20-ref-fc4a)
 - [[CaptainAgman] Rollei RPX 25 (ref: 26a6)](#captainagman-rollei-rpx-25-ref-26a6)
 - [[CaptainAgman] Scotch Scotch Color EXL 100 (ref: b189)](#captainagman-scotch-scotch-color-exl-100-ref-b189)
 - [[CaptainAgman] Silberra P100 (ref: 1d8e)](#captainagman-silberra-p100-ref-1d8e)
@@ -506,7 +506,7 @@ Total scans : 1506
 - [[Rafa Laguillo] Werlisa Werlisa Sport 100 (ref: d7fe)](#rafa-laguillo-werlisa-werlisa-sport-100-ref-d7fe)
 - [[Rhiannon] Candido Candido400 (ref: 5f29)](#rhiannon-candido-candido400-ref-5f29)
 - [[Rhiannon] Star Foto Colour Film for Prints (ref: bdd5)](#rhiannon-star-foto-colour-film-for-prints-ref-bdd5)
-- [[SimonTheSenpai] Adox Scala 50 (ref: c320)](#simonthesenpai-adox-scala-50-ref-c320)
+- [[SimonTheSenpai] ADOX Scala 50 (ref: c320)](#simonthesenpai-adox-scala-50-ref-c320)
 - [[SimonTheSenpai] Harman Phoenix 125 (ref: 1ce9)](#simonthesenpai-harman-phoenix-125-ref-1ce9)
 - [[SimonTheSenpai] Harman Phoenix 125 (ref: 75a6)](#simonthesenpai-harman-phoenix-125-ref-75a6)
 - [[SimonTheSenpai] Mr. Negative Black Market (ref: 9ff8)](#simonthesenpai-mr-negative-black-market-ref-9ff8)
@@ -5713,7 +5713,7 @@ UUID  : 42a87df7b7af411488e419c49eaafaae
 	<img src="./lowres/00791_001.jpg" alt="Lucky C200 35mm film box inside" loading="lazy" width="424" height="500">
 </a>
 
-#### [CaptainAgman] Orwo NP20 (ref: fc4a)
+#### [CaptainAgman] ORWO NP20 (ref: fc4a)
 
 ```
 Format: 35mm         |  Process : BW      
@@ -5724,7 +5724,7 @@ UUID  : 0e700f279e354b36b7ba1ebbfc95fc4a
 ```
 
 <a href="./archive/00792_000.jpg" target="_blank">
-	<img src="./lowres/00792_000.jpg" alt="Orwo NP20 35mm film box outside" loading="lazy" width="500" height="461">
+	<img src="./lowres/00792_000.jpg" alt="ORWO NP20 35mm film box outside" loading="lazy" width="500" height="461">
 </a>
 
 #### [CaptainAgman] Rollei RPX 25 (ref: 26a6)
@@ -10091,7 +10091,7 @@ Notes : Repackaged Agfa XRG 200?
 	<img src="./lowres/00747_001.jpg" alt="Star Foto Colour Film for Prints 35mm film box inside" loading="lazy" width="483" height="500">
 </a>
 
-#### [SimonTheSenpai] Adox Scala 50 (ref: c320)
+#### [SimonTheSenpai] ADOX Scala 50 (ref: c320)
 
 ```
 Format: 35mm         |  Process : BW      
@@ -10102,14 +10102,14 @@ UUID  : 3a02c0e5438c4032a85f8acf19abc320
 ```
 
 <a href="./archive/00819_000.jpg" target="_blank">
-	<img src="./lowres/00819_000.jpg" alt="Adox Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
+	<img src="./lowres/00819_000.jpg" alt="ADOX Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
 </a>
 
 
 `UUID: 5f7a25c663ff4de288976d3fea0e2956`↓
 
 <a href="./archive/00819_001.jpg" target="_blank">
-	<img src="./lowres/00819_001.jpg" alt="Adox Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
+	<img src="./lowres/00819_001.jpg" alt="ADOX Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
 </a>
 
 #### [SimonTheSenpai] Harman Phoenix 125 (ref: 1ce9)

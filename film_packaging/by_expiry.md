@@ -709,7 +709,7 @@ Total scans : 1506
 - [[2027] Lomography Color Negative Film (ref: 1529)](#2027-lomography-color-negative-film-ref-1529)
 - [[2027] Lucky C200 (ref: e6f8)](#2027-lucky-c200-ref-e6f8)
 - [[2027] ADOX CMS 20 II Pro (ref: 0bea)](#2027-adox-cms-20-ii-pro-ref-0bea)
-- [[2027] Adox Scala 50 (ref: c320)](#2027-adox-scala-50-ref-c320)
+- [[2027] ADOX Scala 50 (ref: c320)](#2027-adox-scala-50-ref-c320)
 - [[2027] Lucky C200 (ref: 9c6c)](#2027-lucky-c200-ref-9c6c)
 - [[2027] Harman Switch Azure (ref: df9c)](#2027-harman-switch-azure-ref-df9c)
 - [[2027] Kodak Ektapan P3200 (ref: 2254)](#2027-kodak-ektapan-p3200-ref-2254)
@@ -833,11 +833,11 @@ Total scans : 1506
 - [[Unknown] Mr. Negative Tattoo Flash (ref: 2287)](#unknown-mr-negative-tattoo-flash-ref-2287)
 - [[Unknown] Mutascan Kodak Vision3 500T/5219 (ref: 5150)](#unknown-mutascan-kodak-vision3-500t5219-ref-5150)
 - [[Unknown] Northwest Custom Film Processing Ultra Miniature Film (ref: 70b1)](#unknown-northwest-custom-film-processing-ultra-miniature-film-ref-70b1)
+- [[Unknown] ORWO NP20 (ref: fc4a)](#unknown-orwo-np20-ref-fc4a)
 - [[Unknown] ORWO ORWO Color PC7 (ref: 08f0)](#unknown-orwo-orwo-color-pc7-ref-08f0)
 - [[Unknown] ORWO OrwoChrom UT18 (ref: 81b7)](#unknown-orwo-orwochrom-ut18-ref-81b7)
 - [[Unknown] Optik Oldschool OptiColour 200 (ref: 80d7)](#unknown-optik-oldschool-opticolour-200-ref-80d7)
 - [[Unknown] Optik Oldschool OptiColour 200 (ref: a7c9)](#unknown-optik-oldschool-opticolour-200-ref-a7c9)
-- [[Unknown] Orwo NP20 (ref: fc4a)](#unknown-orwo-np20-ref-fc4a)
 - [[Unknown] Perutz Superomnia (ref: c90d)](#unknown-perutz-superomnia-ref-c90d)
 - [[Unknown] Phöbus-Platten Sheet Film (ref: d505)](#unknown-phöbus-platten-sheet-film-ref-d505)
 - [[Unknown] Polaroid Type 42 (ref: f92c)](#unknown-polaroid-type-42-ref-f92c)
@@ -14742,7 +14742,7 @@ UUID  : 092f316a772246018a8de96ebd380bea
 	<img src="./lowres/00401_001.jpg" alt="ADOX CMS 20 II Pro 35mm film box inside" loading="lazy" width="418" height="500">
 </a>
 
-#### [2027] Adox Scala 50 (ref: c320)
+#### [2027] ADOX Scala 50 (ref: c320)
 
 ```
 Format: 35mm         |  Process : BW      
@@ -14753,14 +14753,14 @@ UUID  : 3a02c0e5438c4032a85f8acf19abc320
 ```
 
 <a href="./archive/00819_000.jpg" target="_blank">
-	<img src="./lowres/00819_000.jpg" alt="Adox Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
+	<img src="./lowres/00819_000.jpg" alt="ADOX Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
 </a>
 
 
 `UUID: 5f7a25c663ff4de288976d3fea0e2956`↓
 
 <a href="./archive/00819_001.jpg" target="_blank">
-	<img src="./lowres/00819_001.jpg" alt="Adox Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
+	<img src="./lowres/00819_001.jpg" alt="ADOX Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
 </a>
 
 #### [2027] Lucky C200 (ref: 9c6c)
@@ -16878,6 +16878,20 @@ Notes : There was a roll of 127 efke R100 inside, not sure if it's the original,
 	<img src="./lowres/00425_002.jpg" alt="Northwest Custom Film Processing Ultra Miniature Film Unknown film box processing envelope" loading="lazy" width="500" height="218">
 </a>
 
+#### [Unknown] ORWO NP20 (ref: fc4a)
+
+```
+Format: 35mm         |  Process : BW      
+ISO   : 80           |  Expiry  : Unknown 
+Type  : Refill       |  Quantity: 36 exp  
+Added : 2026-11-09   |  Author  : CaptainAgman
+UUID  : 0e700f279e354b36b7ba1ebbfc95fc4a
+```
+
+<a href="./archive/00792_000.jpg" target="_blank">
+	<img src="./lowres/00792_000.jpg" alt="ORWO NP20 35mm film box outside" loading="lazy" width="500" height="461">
+</a>
+
 #### [Unknown] ORWO ORWO Color PC7 (ref: 08f0)
 
 ```
@@ -16968,20 +16982,6 @@ UUID  : 187943e086e842469a7f19ddd0f8a7c9
 
 <a href="./archive/00516_000.jpg" target="_blank">
 	<img src="./lowres/00516_000.jpg" alt="Optik Oldschool OptiColour 200 35mm film box outside" loading="lazy" width="500" height="433">
-</a>
-
-#### [Unknown] Orwo NP20 (ref: fc4a)
-
-```
-Format: 35mm         |  Process : BW      
-ISO   : 80           |  Expiry  : Unknown 
-Type  : Refill       |  Quantity: 36 exp  
-Added : 2026-11-09   |  Author  : CaptainAgman
-UUID  : 0e700f279e354b36b7ba1ebbfc95fc4a
-```
-
-<a href="./archive/00792_000.jpg" target="_blank">
-	<img src="./lowres/00792_000.jpg" alt="Orwo NP20 35mm film box outside" loading="lazy" width="500" height="461">
 </a>
 
 #### [Unknown] Perutz Superomnia (ref: c90d)

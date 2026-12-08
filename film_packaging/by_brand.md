@@ -30,7 +30,7 @@ Total scans : 1506
 - [ADOX HR 50 (ref: 4da7)](#adox-hr-50-ref-4da7)
 - [ADOX KB 17 (ref: 88a5)](#adox-kb-17-ref-88a5)
 - [ADOX KB17 (ref: 2c95)](#adox-kb17-ref-2c95)
-- [Adox Scala 50 (ref: c320)](#adox-scala-50-ref-c320)
+- [ADOX Scala 50 (ref: c320)](#adox-scala-50-ref-c320)
 - [Agfa APX (ref: 5276)](#agfa-apx-ref-5276)
 - [Agfa APX 100 (ref: 12c7)](#agfa-apx-100-ref-12c7)
 - [Agfa APX 200 (ref: 9165)](#agfa-apx-200-ref-9165)
@@ -687,6 +687,7 @@ Total scans : 1506
 - [ORWO NP 20 SL (ref: b16c)](#orwo-np-20-sl-ref-b16c)
 - [ORWO NP 22 (ref: 6b7f)](#orwo-np-22-ref-6b7f)
 - [ORWO NP15 (ref: 9a20)](#orwo-np15-ref-9a20)
+- [ORWO NP20 (ref: fc4a)](#orwo-np20-ref-fc4a)
 - [ORWO NP22 (ref: 5437)](#orwo-np22-ref-5437)
 - [ORWO ORWO Color PC7 (ref: 08f0)](#orwo-orwo-color-pc7-ref-08f0)
 - [ORWO OrwoChrom UT18 (ref: 81b7)](#orwo-orwochrom-ut18-ref-81b7)
@@ -707,7 +708,6 @@ Total scans : 1506
 - [Optik Oldschool OptiColour 200 (ref: a7c9)](#optik-oldschool-opticolour-200-ref-a7c9)
 - [Optik Oldschool OptiMono 100 (ref: 312c)](#optik-oldschool-optimono-100-ref-312c)
 - [Optik Oldschool SantaColor (ref: dd85)](#optik-oldschool-santacolor-ref-dd85)
-- [Orwo NP20 (ref: fc4a)](#orwo-np20-ref-fc4a)
 - [PandaCamera DoubleX (ref: a290)](#pandacamera-doublex-ref-a290)
 - [Perfect Photo Inc. Perfect-Pan Film (ref: c214)](#perfect-photo-inc-perfect-pan-film-ref-c214)
 - [Perutz CR 100 (ref: b5df)](#perutz-cr-100-ref-b5df)
@@ -1013,7 +1013,7 @@ UUID  : 14047842e1a641268bfd4d01fcf02c95
 	<img src="./lowres/00065_001.jpg" alt="ADOX KB17 35mm film box inside" loading="lazy" width="500" height="418">
 </a>
 
-#### Adox Scala 50 (ref: c320)
+#### ADOX Scala 50 (ref: c320)
 
 ```
 Format: 35mm         |  Process : BW      
@@ -1024,14 +1024,14 @@ UUID  : 3a02c0e5438c4032a85f8acf19abc320
 ```
 
 <a href="./archive/00819_000.jpg" target="_blank">
-	<img src="./lowres/00819_000.jpg" alt="Adox Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
+	<img src="./lowres/00819_000.jpg" alt="ADOX Scala 50 35mm film box outside" loading="lazy" width="499" height="500">
 </a>
 
 
 `UUID: 5f7a25c663ff4de288976d3fea0e2956`↓
 
 <a href="./archive/00819_001.jpg" target="_blank">
-	<img src="./lowres/00819_001.jpg" alt="Adox Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
+	<img src="./lowres/00819_001.jpg" alt="ADOX Scala 50 35mm film box inside" loading="lazy" width="500" height="500">
 </a>
 
 #### Agfa APX (ref: 5276)
@@ -13793,6 +13793,20 @@ UUID  : 50956257d99f4f24a3ec712e77379a20
 	<img src="./lowres/00394_002.jpg" alt="ORWO NP15 120 film box leaflet" loading="lazy" width="322" height="499">
 </a>
 
+#### ORWO NP20 (ref: fc4a)
+
+```
+Format: 35mm         |  Process : BW      
+ISO   : 80           |  Expiry  : Unknown 
+Type  : Refill       |  Quantity: 36 exp  
+Added : 2026-11-09   |  Author  : CaptainAgman
+UUID  : 0e700f279e354b36b7ba1ebbfc95fc4a
+```
+
+<a href="./archive/00792_000.jpg" target="_blank">
+	<img src="./lowres/00792_000.jpg" alt="ORWO NP20 35mm film box outside" loading="lazy" width="500" height="461">
+</a>
+
 #### ORWO NP22 (ref: 5437)
 
 ```
@@ -14366,20 +14380,6 @@ UUID  : bc9726f8d278473591afb78fc49bdd85
 
 <a href="./archive/00505_000.jpg" target="_blank">
 	<img src="./lowres/00505_000.jpg" alt="Optik Oldschool SantaColor 35mm film box outside" loading="lazy" width="500" height="478">
-</a>
-
-#### Orwo NP20 (ref: fc4a)
-
-```
-Format: 35mm         |  Process : BW      
-ISO   : 80           |  Expiry  : Unknown 
-Type  : Refill       |  Quantity: 36 exp  
-Added : 2026-11-09   |  Author  : CaptainAgman
-UUID  : 0e700f279e354b36b7ba1ebbfc95fc4a
-```
-
-<a href="./archive/00792_000.jpg" target="_blank">
-	<img src="./lowres/00792_000.jpg" alt="Orwo NP20 35mm film box outside" loading="lazy" width="500" height="461">
 </a>
 
 #### PandaCamera DoubleX (ref: a290)
