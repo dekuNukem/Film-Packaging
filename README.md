@@ -29,9 +29,9 @@ This project is **fully open-source**. [`[GitHub Repo]`](https://github.com/deku
 ☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️
 
 ```
-Last Updated: Nov 09 2026
-Unique items: 817
-Total scans : 1466
+Last Updated: Dec 08 2026
+Unique items: 825
+Total scans : 1485
 ```
 
 Or Sort by...
@@ -53,52 +53,66 @@ Or Sort by...
 ```
 Rank  Username                  Contributions    Rank  Username                  Contributions
 ----------------------------------------------    ----------------------------------------------
-1     dekuNukem                 343              37    @toastergod101            7
-2     Luci 101                  102              38    @filmfotofella            7
-3     @ellafridalindblom        79               39    dzindevis                 7
-4     @Hol.m35                  75               40    GreatGizmo74              6
-5     @photos.by.qi             72               41    nick                      6
-6     Pelicram                  71               42    Greg                      6
-7     nyctomanica               70               43    Kristof Lemp              6
+1     dekuNukem                 343              37    Rafa Laguillo             8
+2     Luci 101                  102              38    @toastergod101            7
+3     @ellafridalindblom        79               39    @filmfotofella            7
+4     @Hol.m35                  75               40    dzindevis                 7
+5     @photos.by.qi             72               41    GreatGizmo74              6
+6     Pelicram                  71               42    nick                      6
+7     nyctomanica               70               43    Greg                      6
 8     @recycling.film           69               44    @gregrouxphotography      5
 9     Dialupdude                44               45    Tobias                    5
 10    CaptainAgman              44               46    @janjuudas                5
-11    Mauphoto                  28               47    Henry Gunn                4
-12    The Compartmentalist      24               48    TheSelousScout            4
-13    Chrisbes                  22               49    Vince Costello            4
-14    kaimon                    20               50    Rhiannon                  4
-15    benjaminbeeroll           20               51    @sachynmital              3
-16    @ob.skura                 19               52    @shotbyliampewpew         3
-17    fine-seat                 19               53    Tallbird Cowboy           3
-18    Camera.Riley              19               54    DaFujiDude                3
-19    Nano_Burger               18               55    whoman560                 3
-20    waldoboro                 18               56    Gergely Orsi              3
-21    toader                    17               57    Ensign Expendable         3
-22    b0baspace                 14               58    @seklerek                 2
-23    yc128                     13               59    @ftfilmphotos             2
-24    @SirBrentsworth           13               60    @tylerdrey                2
-25    benikum                   12               61    Warren Umbach             2
-26    u/ReeeSchmidtyWerber      11               62    @flyingcamerastudio       2
-27    @zruk_ts                  10               63    @pommegranny              2
-28    minidiscus                10               64    @sl35hater                2
-29    green eggs and sam        10               65    Yrikonchik                1
-30    lilyu.xyz                 9                66    @ad.astra.per.aspera.1894 1
-31    Kraksen                   9                67    Aoi Yuki                  1
-32    lt_col_tall               9                68    lemoniter                 1
-33    MCB18                     9                69    Joo                       1
-34    reschmidt12               9                70    @titanic_159              1
-35    SimonTheSenpai            9                71    Constantino               1
-36    Rafa Laguillo             8
+11    Mauphoto                  28               47    DaFujiDude                5
+12    The Compartmentalist      24               48    Henry Gunn                4
+13    Chrisbes                  22               49    TheSelousScout            4
+14    Kristof Lemp              21               50    Vince Costello            4
+15    kaimon                    20               51    Rhiannon                  4
+16    benjaminbeeroll           20               52    @sachynmital              3
+17    @ob.skura                 19               53    @shotbyliampewpew         3
+18    fine-seat                 19               54    Tallbird Cowboy           3
+19    Camera.Riley              19               55    whoman560                 3
+20    Nano_Burger               18               56    Gergely Orsi              3
+21    waldoboro                 18               57    Ensign Expendable         3
+22    toader                    17               58    @seklerek                 2
+23    b0baspace                 14               59    @ftfilmphotos             2
+24    yc128                     13               60    @tylerdrey                2
+25    @SirBrentsworth           13               61    Warren Umbach             2
+26    benikum                   12               62    @flyingcamerastudio       2
+27    u/ReeeSchmidtyWerber      11               63    @pommegranny              2
+28    @zruk_ts                  10               64    @sl35hater                2
+29    minidiscus                10               65    @plagmann.cth             2
+30    green eggs and sam        10               66    Yrikonchik                1
+31    lilyu.xyz                 9                67    @ad.astra.per.aspera.1894 1
+32    Kraksen                   9                68    Aoi Yuki                  1
+33    lt_col_tall               9                69    lemoniter                 1
+34    MCB18                     9                70    Joo                       1
+35    reschmidt12               9                71    @titanic_159              1
+36    SimonTheSenpai            9                72    Constantino               1
 ```
 
 ## Recent Activities
 
 ```
+2026-12-08
+  - Kristof Lemp: Kodak BG-4
+  - Kristof Lemp: Kodak T-MAX 400 Pro
+  - Kristof Lemp: Kodak Vericolor II 4108
+  - Kristof Lemp: Konica SuperSR 200
+  - Kristof Lemp: Konica Minolta VX100 Super
+
+2026-12-03
+  - DaFujiDude: Agfa Agfapan APX 100
+
+2026-12-02
+  - @plagmann.cth: Polaroid B&W 600 Film
+  - @plagmann.cth: Trojka PNK
+
 2026-11-09
   - CaptainAgman: Agfa Agfapan APX 25
   - CaptainAgman: Bureau for the Propaganda of Soviet Film Art Positive Photo Film
-  - CaptainAgman: Foma Fomapan Action 400
   - CaptainAgman: Foma Fomapan action 400
+  - CaptainAgman: Foma Fomapan Action 400
   - CaptainAgman: Fujifilm Superia 200
   - CaptainAgman: Ilford SFX 200
   - CaptainAgman: Kodak ColorPlus
@@ -136,52 +150,6 @@ Rank  Username                  Contributions    Rank  Username                 
   - @recycling.film: Kids Station Toys Batman Returns High Quality 35mm Print Film
   - @recycling.film: Marvel Fantastic 4 35mm Color Film
   - @recycling.film: Marvel Spider-Man 2 35mm Color Print Film
-
-2026-11-02
-  - @ellafridalindblom: Foma Repro
-  - @ellafridalindblom: Mimosa Porträtyp
-  - @ellafridalindblom: Mimosa Porträtyp-Antihalo
-
-2026-10-21
-  - @Hol.m35: Cyberpunk 800T
-
-2026-10-19
-  - @ellafridalindblom: Du Pont Defender X-F Pan
-  - @ellafridalindblom: Gevaert Panchromosa
-  - @ellafridalindblom: Goecker Extra rapid Emulsionsplade Ideal
-  - @ellafridalindblom: Hauff Pancola-Lichthoffrei
-  - @ellafridalindblom: Mimosa A.G. Mimosa-Platte Finogran
-  - @ellafridalindblom: Seed Dry Plates
-  - @shotbyliampewpew: Fujifilm Fujichrome 400 D
-  - @shotbyliampewpew: Fujifilm Fujicolor Superia 100
-  - @sl35hater: Fujifilm Superia
-  - @sl35hater: Fujifilm Superia X-TRA
-  - dekuNukem: Cyberpunk 400D Color Film AHU
-  - Gergely Orsi: Forte Fortepan Super Film
-  - green eggs and sam: Boots 100 Colour Slide
-  - green eggs and sam: Boots Universal
-  - green eggs and sam: Jessops Diamond Everyday
-  - green eggs and sam: Kodak Color Plus
-  - green eggs and sam: Kodak Gold
-  - green eggs and sam: Kodak Kodacolor 200
-  - kaimon: Kodak T-MAX 100
-  - Kristof Lemp: Fujifilm Fujichrome 100ix
-  - reschmidt12: Kodak Ektachrome E100
-  - reschmidt12: Kodak Ektacolor Pro 160
-  - reschmidt12: Kodak Ektacolor Pro 400
-  - reschmidt12: Kodak Ektacolor Pro 800
-  - reschmidt12: Kodak Ektapan 100
-  - reschmidt12: Kodak Ektapan 400
-  - reschmidt12: Kodak Ektapan P3200
-  - reschmidt12: Kodak Tri-X 400
-  - reschmidt12: Kodak Ultramax 400
-  - Rhiannon: Candido Candido400
-  - Rhiannon: Star Foto Colour Film for Prints
-  - Vince Costello: Kodak Ektachrome 200
-  - waldoboro: Yashica Film for Color Prints
-  - whoman560: Kodak Gold
-  - whoman560: Kodak Kodacolor 200
-  - whoman560: Lomography Lomochrome Color'92
 ```
 
 ## Disclaimer

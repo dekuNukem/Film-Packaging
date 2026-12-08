@@ -15,9 +15,9 @@ Want to contribute? [Check out the guidelines!](../contribution_guide.md)
 ☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️☝️
 
 ```
-Last Updated: Nov 09 2026
-Unique items: 817
-Total scans : 1466
+Last Updated: Dec 08 2026
+Unique items: 825
+Total scans : 1485
 ```
 
 -----
@@ -36,6 +36,7 @@ Total scans : 1466
 - [[BW] Agfa APX 100 (ref: 12c7)](#bw-agfa-apx-100-ref-12c7)
 - [[BW] Agfa APX 200 (ref: 9165)](#bw-agfa-apx-200-ref-9165)
 - [[BW] Agfa APX 400 (ref: 379a)](#bw-agfa-apx-400-ref-379a)
+- [[BW] Agfa Agfapan APX 100 (ref: 8534)](#bw-agfa-agfapan-apx-100-ref-8534)
 - [[BW] Agfa Agfapan APX 100 (ref: e271)](#bw-agfa-agfapan-apx-100-ref-e271)
 - [[BW] Agfa Agfapan APX 25 (ref: ce22)](#bw-agfa-agfapan-apx-25-ref-ce22)
 - [[BW] Agfa Agfapan APX 25 (ref: 5a92)](#bw-agfa-agfapan-apx-25-ref-5a92)
@@ -161,6 +162,7 @@ Total scans : 1466
 - [[BW] Kentmere PAN 400 (ref: d223)](#bw-kentmere-pan-400-ref-d223)
 - [[BW] Kentmere PAN 400 (ref: 827e)](#bw-kentmere-pan-400-ref-827e)
 - [[BW] Kentmere PAN 400 (ref: a327)](#bw-kentmere-pan-400-ref-a327)
+- [[BW] Kodak BG-4 (ref: 2909)](#bw-kodak-bg-4-ref-2909)
 - [[BW] Kodak Eastman Tri-X Reversal Film 7278 (ref: 8468)](#bw-kodak-eastman-tri-x-reversal-film-7278-ref-8468)
 - [[BW] Kodak Ektagraphic HC Slide Film (ref: d2a2)](#bw-kodak-ektagraphic-hc-slide-film-ref-d2a2)
 - [[BW] Kodak Ektapan 100 (ref: aae1)](#bw-kodak-ektapan-100-ref-aae1)
@@ -199,6 +201,7 @@ Total scans : 1466
 - [[BW] Kodak T-MAX 100 (ref: 3aab)](#bw-kodak-t-max-100-ref-3aab)
 - [[BW] Kodak T-MAX 400 (ref: a34d)](#bw-kodak-t-max-400-ref-a34d)
 - [[BW] Kodak T-MAX 400 (ref: 0a2e)](#bw-kodak-t-max-400-ref-0a2e)
+- [[BW] Kodak T-MAX 400 Pro (ref: e9cd)](#bw-kodak-t-max-400-pro-ref-e9cd)
 - [[BW] Kodak T-MAX P3200 (ref: 1dff)](#bw-kodak-t-max-p3200-ref-1dff)
 - [[BW] Kodak T-MAX P3200 (ref: 521a)](#bw-kodak-t-max-p3200-ref-521a)
 - [[BW] Kodak T-MAX P3200 (ref: 43a2)](#bw-kodak-t-max-p3200-ref-43a2)
@@ -540,6 +543,7 @@ Total scans : 1466
 - [[C-41] Kodak Ultramax 400 (ref: 7b56)](#c-41-kodak-ultramax-400-ref-7b56)
 - [[C-41] Kodak Vericolor 400 (ref: d8e3)](#c-41-kodak-vericolor-400-ref-d8e3)
 - [[C-41] Kodak Vericolor 400 Plus (ref: bd88)](#c-41-kodak-vericolor-400-plus-ref-bd88)
+- [[C-41] Kodak Vericolor II 4108 (ref: fba0)](#c-41-kodak-vericolor-ii-4108-ref-fba0)
 - [[C-41] Kodak Vericolor III (ref: 4b3e)](#c-41-kodak-vericolor-iii-ref-4b3e)
 - [[C-41] Kodak Värikuvafilmi (ref: f9ff)](#c-41-kodak-värikuvafilmi-ref-f9ff)
 - [[C-41] Konica Centuria 200 (ref: e155)](#c-41-konica-centuria-200-ref-e155)
@@ -549,11 +553,13 @@ Total scans : 1466
 - [[C-41] Konica KonicaColor VX 200 (ref: fe53)](#c-41-konica-konicacolor-vx-200-ref-fe53)
 - [[C-41] Konica SXG 100 (ref: 4096)](#c-41-konica-sxg-100-ref-4096)
 - [[C-41] Konica Sepia Professional (ref: 0b40)](#c-41-konica-sepia-professional-ref-0b40)
+- [[C-41] Konica SuperSR 200 (ref: c3a5)](#c-41-konica-supersr-200-ref-c3a5)
 - [[C-41] Konica VX 100 Super (ref: 90b4)](#c-41-konica-vx-100-super-ref-90b4)
 - [[C-41] Konica VX 200 (ref: 8578)](#c-41-konica-vx-200-ref-8578)
 - [[C-41] Konica Minolta Centuria Super (ref: 95f0)](#c-41-konica-minolta-centuria-super-ref-95f0)
 - [[C-41] Konica Minolta Centuria Super (ref: 9b08)](#c-41-konica-minolta-centuria-super-ref-9b08)
 - [[C-41] Konica Minolta Commercial Color Film (ref: e903)](#c-41-konica-minolta-commercial-color-film-ref-e903)
+- [[C-41] Konica Minolta VX100 Super (ref: e9a4)](#c-41-konica-minolta-vx100-super-ref-e9a4)
 - [[C-41] Lloyds Pharmacy APS Film (ref: c7cf)](#c-41-lloyds-pharmacy-aps-film-ref-c7cf)
 - [[C-41] Lloyds Pharmacy Colour Film (ref: 074c)](#c-41-lloyds-pharmacy-colour-film-ref-074c)
 - [[C-41] Lloyds Pharmacy Colour Film (ref: 77d9)](#c-41-lloyds-pharmacy-colour-film-ref-77d9)
@@ -763,6 +769,7 @@ Total scans : 1466
 - [[Instant] Polaroid 690 (ref: bd98)](#instant-polaroid-690-ref-bd98)
 - [[Instant] Polaroid 87 (ref: 62ef)](#instant-polaroid-87-ref-62ef)
 - [[Instant] Polaroid 990 (ref: e3bc)](#instant-polaroid-990-ref-e3bc)
+- [[Instant] Polaroid B&W 600 Film (ref: e099)](#instant-polaroid-b-w-600-film-ref-e099)
 - [[Instant] Polaroid B&W i-Type Film (ref: 963a)](#instant-polaroid-b-w-i-type-film-ref-963a)
 - [[Instant] Polaroid Color 600 Film (ref: e12f)](#instant-polaroid-color-600-film-ref-e12f)
 - [[Instant] Polaroid Color 600 Film Round Frame (ref: d985)](#instant-polaroid-color-600-film-round-frame-ref-d985)
@@ -839,6 +846,7 @@ Total scans : 1466
 - [[Unknown] Svema DS-4 (ref: 7387)](#unknown-svema-ds-4-ref-7387)
 - [[Unknown] Svema DS-5M (ref: aa87)](#unknown-svema-ds-5m-ref-aa87)
 - [[Unknown] Triple-Print Film Labs Color Negative Film (ref: 88e6)](#unknown-triple-print-film-labs-color-negative-film-ref-88e6)
+- [[Unknown] Trojka PNK (ref: 5d96)](#unknown-trojka-pnk-ref-5d96)
 
 
 -----
@@ -1177,6 +1185,27 @@ UUID  : 4cda6eac0745457482882631cdbf379a
 
 <a href="./archive/00720_001.jpg" target="_blank">
 	<img src="./lowres/00720_001.jpg" alt="Agfa APX 400 35mm film box inside" loading="lazy" width="385" height="500">
+</a>
+
+#### [BW] Agfa Agfapan APX 100 (ref: 8534)
+
+```
+Format: 120          |  Process : BW      
+ISO   : 100          |  Expiry  : 2004-01 
+Type  : Single Pack  |  Quantity: N/A     
+Added : 2026-12-03   |  Author  : DaFujiDude
+UUID  : e0f96a32293f4ffe8072a063f78e8534
+```
+
+<a href="./archive/00824_000.jpg" target="_blank">
+	<img src="./lowres/00824_000.jpg" alt="Agfa Agfapan APX 100 120 film box outside" loading="lazy" width="500" height="426">
+</a>
+
+
+`UUID: f81da8d22ae4436da3c04c607d440230`↓
+
+<a href="./archive/00824_001.jpg" target="_blank">
+	<img src="./lowres/00824_001.jpg" alt="Agfa Agfapan APX 100 120 film box inside" loading="lazy" width="500" height="430">
 </a>
 
 #### [BW] Agfa Agfapan APX 100 (ref: e271)
@@ -3603,6 +3632,21 @@ UUID  : 58f2bea3a3204a1dafebf2881d99a327
 	<img src="./lowres/00145_001.jpg" alt="Kentmere PAN 400 35mm film box inside" loading="lazy" width="438" height="500">
 </a>
 
+#### [BW] Kodak BG-4 (ref: 2909)
+
+```
+Format: 6.5x9cm      |  Process : BW      
+ISO   : Unknown      |  Expiry  : Unknown 
+Type  : Single Pack  |  Quantity: 100 sheets
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 68a0a6b684204c00879b66f84c692909
+Notes : Photographic paper
+```
+
+<a href="./archive/00827_000.jpg" target="_blank">
+	<img src="./lowres/00827_000.jpg" alt="Kodak BG-4 6.5x9cm film box outside" loading="lazy" width="500" height="384">
+</a>
+
 #### [BW] Kodak Eastman Tri-X Reversal Film 7278 (ref: 8468)
 
 ```
@@ -4296,6 +4340,41 @@ UUID  : 9e8ce3c9962b416abe196c890efc0a2e
 
 <a href="./archive/00634_001.jpg" target="_blank">
 	<img src="./lowres/00634_001.jpg" alt="Kodak T-MAX 400 35mm film box inside" loading="lazy" width="398" height="500">
+</a>
+
+#### [BW] Kodak T-MAX 400 Pro (ref: e9cd)
+
+```
+Format: 35mm         |  Process : BW      
+ISO   : 400          |  Expiry  : 2004-06 
+Type  : Refill       |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 108bba22b22644f19801620e7802e9cd
+```
+
+<a href="./archive/00829_000.jpg" target="_blank">
+	<img src="./lowres/00829_000.jpg" alt="Kodak T-MAX 400 Pro 35mm film box outside" loading="lazy" width="410" height="499">
+</a>
+
+
+`UUID: 3fbde3dabe78417191c30372c4a88d36`↓
+
+<a href="./archive/00829_001.jpg" target="_blank">
+	<img src="./lowres/00829_001.jpg" alt="Kodak T-MAX 400 Pro 35mm film box inside" loading="lazy" width="414" height="499">
+</a>
+
+
+`UUID: bc45c87c84534bc29b5ee585c66f97c5`↓
+
+<a href="./archive/00829_002.jpg" target="_blank">
+	<img src="./lowres/00829_002.jpg" alt="Kodak T-MAX 400 Pro 35mm film cartridge" loading="lazy" width="493" height="500">
+</a>
+
+
+`UUID: c76ede1cadd147af9c484e480d0237f8`↓
+
+<a href="./archive/00829_003.jpg" target="_blank">
+	<img src="./lowres/00829_003.jpg" alt="Kodak T-MAX 400 Pro 35mm film cartridge" loading="lazy" width="500" height="500">
 </a>
 
 #### [BW] Kodak T-MAX P3200 (ref: 1dff)
@@ -10463,6 +10542,34 @@ UUID  : 8b882b8198ca4aeb8180b8743269bd88
 	<img src="./lowres/00238_003.jpg" alt="Kodak Vericolor 400 Plus 120 film box outside" loading="lazy" width="500" height="341">
 </a>
 
+#### [C-41] Kodak Vericolor II 4108 (ref: fba0)
+
+```
+Format: 9x12cm       |  Process : C-41    
+ISO   : 100          |  Expiry  : 1982-09 
+Type  : Single Pack  |  Quantity: 10 sheets
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 9ac045312bc54a9b9fa93c4b15e1fba0
+```
+
+<a href="./archive/00826_000.jpg" target="_blank">
+	<img src="./lowres/00826_000.jpg" alt="Kodak Vericolor II 4108 9x12cm film box outside" loading="lazy" width="401" height="500">
+</a>
+
+
+`UUID: 58a768b6d5984b72b6a68037f6c5b99f`↓
+
+<a href="./archive/00826_001.jpg" target="_blank">
+	<img src="./lowres/00826_001.jpg" alt="Kodak Vericolor II 4108 9x12cm film box outside" loading="lazy" width="406" height="500">
+</a>
+
+
+`UUID: f6590119191c4c5cb75e754c77a2c643`↓
+
+<a href="./archive/00826_002.jpg" target="_blank">
+	<img src="./lowres/00826_002.jpg" alt="Kodak Vericolor II 4108 9x12cm film box outside" loading="lazy" width="500" height="113">
+</a>
+
 #### [C-41] Kodak Vericolor III (ref: 4b3e)
 
 ```
@@ -10645,6 +10752,48 @@ UUID  : 83467c04e5254b4286b48e5a8e1b0b40
 	<img src="./lowres/00340_000.jpg" alt="Konica Sepia Professional 120 film box outside" loading="lazy" width="500" height="436">
 </a>
 
+#### [C-41] Konica SuperSR 200 (ref: c3a5)
+
+```
+Format: 126          |  Process : C-41    
+ISO   : 200          |  Expiry  : 1994-11 
+Type  : Single Pack  |  Quantity: 24 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 0c712e669bd3441680bae42e002fc3a5
+```
+
+<a href="./archive/00825_000.jpg" target="_blank">
+	<img src="./lowres/00825_000.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: f39db08d5f5445238a3d3cc1a150200b`↓
+
+<a href="./archive/00825_001.jpg" target="_blank">
+	<img src="./lowres/00825_001.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: 1b0b815b22d24c21bf0f7450e111ffb7`↓
+
+<a href="./archive/00825_002.jpg" target="_blank">
+	<img src="./lowres/00825_002.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: 1ccdd0d87e944007bac0dafb4dcccfc2`↓
+
+<a href="./archive/00825_003.jpg" target="_blank">
+	<img src="./lowres/00825_003.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: fb3e1fa07e05418c8396f38edc9f1346`↓
+
+<a href="./archive/00825_004.jpg" target="_blank">
+	<img src="./lowres/00825_004.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
 #### [C-41] Konica VX 100 Super (ref: 90b4)
 
 ```
@@ -10741,6 +10890,27 @@ UUID  : 0b703dc8e8c74e8b9dd3215fa370e903
 
 <a href="./archive/00291_000.jpg" target="_blank">
 	<img src="./lowres/00291_000.jpg" alt="Konica Minolta Commercial Color Film 35mm film box outside" loading="lazy" width="451" height="500">
+</a>
+
+#### [C-41] Konica Minolta VX100 Super (ref: e9a4)
+
+```
+Format: 35mm         |  Process : C-41    
+ISO   : 100          |  Expiry  : 2008-02 
+Type  : Single Pack  |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 63bd9d1ea9274fd0bd1fa6649a71e9a4
+```
+
+<a href="./archive/00828_000.jpg" target="_blank">
+	<img src="./lowres/00828_000.jpg" alt="Konica Minolta VX100 Super 35mm film box outside" loading="lazy" width="376" height="499">
+</a>
+
+
+`UUID: 10ffd91e572f466c92e51a916fd6612a`↓
+
+<a href="./archive/00828_001.jpg" target="_blank">
+	<img src="./lowres/00828_001.jpg" alt="Konica Minolta VX100 Super 35mm film box inside" loading="lazy" width="376" height="499">
 </a>
 
 #### [C-41] Lloyds Pharmacy APS Film (ref: c7cf)
@@ -14714,6 +14884,20 @@ UUID  : 79f8183905d443aaaab84c6f0944e3bc
 	<img src="./lowres/00349_003.jpg" alt="Polaroid 990 Instant Integral Film film box inside" loading="lazy" width="484" height="500">
 </a>
 
+#### [Instant] Polaroid B&W 600 Film (ref: e099)
+
+```
+Format: Instant Integral Film|  Process : Instant 
+ISO   : 640          |  Expiry  : 2026-04 
+Type  : Single Pack  |  Quantity: 8 exp   
+Added : 2026-12-02   |  Author  : @plagmann.cth
+UUID  : 825c8b5237d745eba8cd32903f08e099
+```
+
+<a href="./archive/00822_000.jpg" target="_blank">
+	<img src="./lowres/00822_000.jpg" alt="Polaroid B&W 600 Film Instant Integral Film film box outside" loading="lazy" width="400" height="500">
+</a>
+
 #### [Instant] Polaroid B&W i-Type Film (ref: 963a)
 
 ```
@@ -16855,6 +17039,20 @@ Notes : Division of Film Corporation of America
 	<img src="./lowres/00427_002.jpg" alt="Triple-Print Film Labs Color Negative Film 127 film box leaflet" loading="lazy" width="500" height="378">
 </a>
 
+#### [Unknown] Trojka PNK (ref: 5d96)
+
+```
+Format: Disposable Camera|  Process : Unknown 
+ISO   : Unknown      |  Expiry  : Unknown 
+Type  : Single Pack  |  Quantity: Unknown 
+Added : 2026-12-02   |  Author  : @plagmann.cth
+UUID  : cebaa224784f4a53a5a53594280e5d96
+```
+
+<a href="./archive/00823_000.jpg" target="_blank">
+	<img src="./lowres/00823_000.jpg" alt="Trojka PNK Disposable Camera film box outside" loading="lazy" width="400" height="500">
+</a>
+
 ## Want to Contribute?
 
 [Check out the guidelines!](../contribution_guide.md)
@@ -16864,42 +17062,42 @@ Notes : Division of Film Corporation of America
 ```
 Rank  Username                  Contributions    Rank  Username                  Contributions
 ----------------------------------------------    ----------------------------------------------
-1     dekuNukem                 343              37    @toastergod101            7
-2     Luci 101                  102              38    @filmfotofella            7
-3     @ellafridalindblom        79               39    dzindevis                 7
-4     @Hol.m35                  75               40    GreatGizmo74              6
-5     @photos.by.qi             72               41    nick                      6
-6     Pelicram                  71               42    Greg                      6
-7     nyctomanica               70               43    Kristof Lemp              6
+1     dekuNukem                 343              37    Rafa Laguillo             8
+2     Luci 101                  102              38    @toastergod101            7
+3     @ellafridalindblom        79               39    @filmfotofella            7
+4     @Hol.m35                  75               40    dzindevis                 7
+5     @photos.by.qi             72               41    GreatGizmo74              6
+6     Pelicram                  71               42    nick                      6
+7     nyctomanica               70               43    Greg                      6
 8     @recycling.film           69               44    @gregrouxphotography      5
 9     Dialupdude                44               45    Tobias                    5
 10    CaptainAgman              44               46    @janjuudas                5
-11    Mauphoto                  28               47    Henry Gunn                4
-12    The Compartmentalist      24               48    TheSelousScout            4
-13    Chrisbes                  22               49    Vince Costello            4
-14    kaimon                    20               50    Rhiannon                  4
-15    benjaminbeeroll           20               51    @sachynmital              3
-16    @ob.skura                 19               52    @shotbyliampewpew         3
-17    fine-seat                 19               53    Tallbird Cowboy           3
-18    Camera.Riley              19               54    DaFujiDude                3
-19    Nano_Burger               18               55    whoman560                 3
-20    waldoboro                 18               56    Gergely Orsi              3
-21    toader                    17               57    Ensign Expendable         3
-22    b0baspace                 14               58    @seklerek                 2
-23    yc128                     13               59    @ftfilmphotos             2
-24    @SirBrentsworth           13               60    @tylerdrey                2
-25    benikum                   12               61    Warren Umbach             2
-26    u/ReeeSchmidtyWerber      11               62    @flyingcamerastudio       2
-27    @zruk_ts                  10               63    @pommegranny              2
-28    minidiscus                10               64    @sl35hater                2
-29    green eggs and sam        10               65    Yrikonchik                1
-30    lilyu.xyz                 9                66    @ad.astra.per.aspera.1894 1
-31    Kraksen                   9                67    Aoi Yuki                  1
-32    lt_col_tall               9                68    lemoniter                 1
-33    MCB18                     9                69    Joo                       1
-34    reschmidt12               9                70    @titanic_159              1
-35    SimonTheSenpai            9                71    Constantino               1
-36    Rafa Laguillo             8
+11    Mauphoto                  28               47    DaFujiDude                5
+12    The Compartmentalist      24               48    Henry Gunn                4
+13    Chrisbes                  22               49    TheSelousScout            4
+14    Kristof Lemp              21               50    Vince Costello            4
+15    kaimon                    20               51    Rhiannon                  4
+16    benjaminbeeroll           20               52    @sachynmital              3
+17    @ob.skura                 19               53    @shotbyliampewpew         3
+18    fine-seat                 19               54    Tallbird Cowboy           3
+19    Camera.Riley              19               55    whoman560                 3
+20    Nano_Burger               18               56    Gergely Orsi              3
+21    waldoboro                 18               57    Ensign Expendable         3
+22    toader                    17               58    @seklerek                 2
+23    b0baspace                 14               59    @ftfilmphotos             2
+24    yc128                     13               60    @tylerdrey                2
+25    @SirBrentsworth           13               61    Warren Umbach             2
+26    benikum                   12               62    @flyingcamerastudio       2
+27    u/ReeeSchmidtyWerber      11               63    @pommegranny              2
+28    @zruk_ts                  10               64    @sl35hater                2
+29    minidiscus                10               65    @plagmann.cth             2
+30    green eggs and sam        10               66    Yrikonchik                1
+31    lilyu.xyz                 9                67    @ad.astra.per.aspera.1894 1
+32    Kraksen                   9                68    Aoi Yuki                  1
+33    lt_col_tall               9                69    lemoniter                 1
+34    MCB18                     9                70    Joo                       1
+35    reschmidt12               9                71    @titanic_159              1
+36    SimonTheSenpai            9                72    Constantino               1
 ```
 
 ## Questions or Comments?

@@ -1465,3 +1465,22 @@ index,sub_index,item_type,brand,product,film_format,film_speed_iso,process,expir
 820,1,film_box_inside,Harman,Phoenix 125,35mm,125,C-41,202807,1794230543,b305712c225a86cce3ae052c6f849788,1c353bbab444460ea7af5c1c94afd136,00820_001.jpg,SimonTheSenpai,,Single Pack,36,exp
 821,0,film_box_outside,Harman,Phoenix 125,120,125,C-41,202808,1794230629,37efa68c8a303e136a7d2ab1f999bff3,f637985584914a30947865b362db75a6,00821_000.jpg,SimonTheSenpai,,Single Pack,N/A,
 821,1,film_box_inside,Harman,Phoenix 125,120,125,C-41,202808,1794230632,6ec7a6c3c8823eef502c9c328b65916f,ce7b289fc9864573a8290d67e7e6f077,00821_001.jpg,SimonTheSenpai,,Single Pack,N/A,
+822,0,film_box_outside,Polaroid,B&W 600 Film,Instant Integral Film,640,Instant,202604,1796218122,593f9bedadfdecae6b361c7738e511f0,825c8b5237d745eba8cd32903f08e099,00822_000.jpg,@plagmann.cth,,Single Pack,8,exp
+823,0,film_box_outside,Trojka,PNK,Disposable Camera,Unknown,Unknown,Unknown,1796218197,93828c540e4a2c797071c19345151550,cebaa224784f4a53a5a53594280e5d96,00823_000.jpg,@plagmann.cth,,Single Pack,Unknown,
+824,0,film_box_outside,Agfa,Agfapan APX 100,120,100,BW,200401,1796295940,1a63e7309844300ff1025f428917b4d9,e0f96a32293f4ffe8072a063f78e8534,00824_000.jpg,DaFujiDude,,Single Pack,N/A,
+824,1,film_box_inside,Agfa,Agfapan APX 100,120,100,BW,200401,1796295941,cb753afbc5bbd8ac6533ac723ef2ee6f,f81da8d22ae4436da3c04c607d440230,00824_001.jpg,DaFujiDude,,Single Pack,N/A,
+825,0,film_box_outside,Konica,SuperSR 200,126,200,C-41,199411,1796736535,6648347e6a808030bebf383aa38eb050,0c712e669bd3441680bae42e002fc3a5,00825_000.jpg,Kristof Lemp,,Single Pack,24,exp
+825,1,film_box_outside,Konica,SuperSR 200,126,200,C-41,199411,1796736537,50e8f7ade2eead58dc8e11f0f6e171cf,f39db08d5f5445238a3d3cc1a150200b,00825_001.jpg,Kristof Lemp,,Single Pack,24,exp
+825,2,film_box_outside,Konica,SuperSR 200,126,200,C-41,199411,1796736540,bec5a86b9dfb2544d845a469fa66bab0,1b0b815b22d24c21bf0f7450e111ffb7,00825_002.jpg,Kristof Lemp,,Single Pack,24,exp
+825,3,film_box_outside,Konica,SuperSR 200,126,200,C-41,199411,1796736541,faa23c111d3f0c7896923eef2d0f2046,1ccdd0d87e944007bac0dafb4dcccfc2,00825_003.jpg,Kristof Lemp,,Single Pack,24,exp
+825,4,film_box_outside,Konica,SuperSR 200,126,200,C-41,199411,1796736543,3b15ebf2d0340bd0f89f8be1b32a1f3c,fb3e1fa07e05418c8396f38edc9f1346,00825_004.jpg,Kristof Lemp,,Single Pack,24,exp
+826,0,film_box_outside,Kodak,Vericolor II 4108,9x12cm,100,C-41,198209,1796736758,b49bb93d43b13f0064d015be2c40e163,9ac045312bc54a9b9fa93c4b15e1fba0,00826_000.jpg,Kristof Lemp,,Single Pack,10,sheets
+826,1,film_box_outside,Kodak,Vericolor II 4108,9x12cm,100,C-41,198209,1796736759,babc3f46de394ed97330eea1898ebe5d,58a768b6d5984b72b6a68037f6c5b99f,00826_001.jpg,Kristof Lemp,,Single Pack,10,sheets
+826,2,film_box_outside,Kodak,Vericolor II 4108,9x12cm,100,C-41,198209,1796736763,90924afb92b5a5b8f6f0c29e2b79a7ce,f6590119191c4c5cb75e754c77a2c643,00826_002.jpg,Kristof Lemp,,Single Pack,10,sheets
+827,0,film_box_outside,Kodak,BG-4,6.5x9cm,Unknown,BW,Unknown,1796737177,9980b78939dc9a5273872d2a3b41e30c,68a0a6b684204c00879b66f84c692909,00827_000.jpg,Kristof Lemp,Photographic paper,Single Pack,100,sheets
+828,0,film_box_outside,Konica Minolta,VX100 Super,35mm,100,C-41,200802,1796739106,8bdedd2d5c5a2dbefe77abbed1c6c0d7,63bd9d1ea9274fd0bd1fa6649a71e9a4,00828_000.jpg,Kristof Lemp,,Single Pack,36,exp
+828,1,film_box_inside,Konica Minolta,VX100 Super,35mm,100,C-41,200802,1796739109,f5b3548c93cf0c8991b4a11f063877e5,10ffd91e572f466c92e51a916fd6612a,00828_001.jpg,Kristof Lemp,,Single Pack,36,exp
+829,0,film_box_outside,Kodak,T-MAX 400 Pro,35mm,400,BW,200406,1796739185,6b21ca964c9eea00f2ce10514771cbcf,108bba22b22644f19801620e7802e9cd,00829_000.jpg,Kristof Lemp,,Refill,36,exp
+829,1,film_box_inside,Kodak,T-MAX 400 Pro,35mm,400,BW,200406,1796739187,8eb478c3382add57ad1303f2096aa412,3fbde3dabe78417191c30372c4a88d36,00829_001.jpg,Kristof Lemp,,Refill,36,exp
+829,2,film_cartridge,Kodak,T-MAX 400 Pro,35mm,400,BW,200406,1796739191,764adcaa64bf22cba9f6559b9d1c38bd,bc45c87c84534bc29b5ee585c66f97c5,00829_002.jpg,Kristof Lemp,,Refill,36,exp
+829,3,film_cartridge,Kodak,T-MAX 400 Pro,35mm,400,BW,200406,1796739198,dcd94cd7ade132d0eb89c81e150e2078,c76ede1cadd147af9c484e480d0237f8,00829_003.jpg,Kristof Lemp,,Refill,36,exp
